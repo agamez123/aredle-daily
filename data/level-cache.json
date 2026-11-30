@@ -41272,5 +41272,101 @@
       }
     ],
     "fetchedAt": "2026-11-29T13:20:43.214Z"
+  },
+  "4b064f5d-f046-4dab-975d-fa4ed3e6bab5": {
+    "publisher": {
+      "id": "df27af7b-e320-47d3-8b0a-e4557a4f05c0",
+      "username": "ec5f043f5",
+      "global_name": "DreamTide"
+    },
+    "verifications": [
+      {
+        "id": "57d1d7a6-d55f-487a-98cb-dde6a62a5c83",
+        "submitted_by": {
+          "id": "1dcdbe8f-6bb2-4364-a851-42ad9435d3ba",
+          "username": "cobrablitz",
+          "global_name": "cobrablitz"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=2Nu45I-GuI4",
+        "hide_video": false,
+        "achieved_at": "2025-12-31T05:31:12Z",
+        "created_at": "2026-08-16T00:23:19.646488Z",
+        "updated_at": "2026-08-16T00:23:19.646488Z"
+      }
+    ],
+    "fetchedAt": "2026-11-30T15:23:21.374Z"
+  },
+  "1c8414cd-7d46-4f04-91f7-709af9a453cb": {
+    "publisher": {
+      "id": "88452993-aab8-43c5-a2eb-64a9164c503b",
+      "username": "a7162f43e",
+      "global_name": "Fhewi"
+    },
+    "verifications": [
+      {
+        "id": "f2d6d3a2-5477-41b6-ab44-d5a9189da9ec",
+        "submitted_by": {
+          "id": "4dab4e4a-2836-402d-99d4-a9b75902b095",
+          "username": "gdclutter.",
+          "global_name": "clutter"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=QO_i2hOTdPY",
+        "hide_video": false,
+        "achieved_at": "2025-06-15T05:11:08Z",
+        "created_at": "2026-08-16T00:23:13.888966Z",
+        "updated_at": "2026-08-16T00:23:13.888966Z"
+      }
+    ],
+    "fetchedAt": "2026-11-30T15:23:21.383Z"
+  },
+  "d6afbd4f-5893-49c1-929c-b6e6fbed9405": {
+    "publisher": {
+      "id": "221b472b-a1aa-4167-a7fb-12aa5c8b9d01",
+      "username": "bigbadbarry1",
+      "global_name": "Bigbadbarry1"
+    },
+    "verifications": [
+      {
+        "id": "d967bc8e-2881-4e6f-b985-1265161a7162",
+        "submitted_by": {
+          "id": "221b472b-a1aa-4167-a7fb-12aa5c8b9d01",
+          "username": "bigbadbarry1",
+          "global_name": "Bigbadbarry1"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/sg2kkPsQeWM?si=KN4dKa8yyE3-b5Jw",
+        "hide_video": false,
+        "achieved_at": "2026-11-10T16:33:52.978623Z",
+        "created_at": "2026-11-10T16:33:52.978623Z",
+        "updated_at": "2026-11-10T16:33:52.978623Z"
+      }
+    ],
+    "fetchedAt": "2026-11-30T15:23:21.389Z"
+  },
+  "5095bed6-806c-4963-9b0d-d120e9a0e7f4": {
+    "publisher": {
+      "id": "68c54a36-6521-41c5-bb37-4e61acc73d9e",
+      "username": "gitanokiller2026",
+      "global_name": "Konter"
+    },
+    "verifications": [
+      {
+        "id": "f5965944-8115-45cb-9caa-f41b2f08cdd6",
+        "submitted_by": {
+          "id": "73bdcc77-2fc3-4b00-a240-d9d38af60d51",
+          "username": "jusamnz",
+          "global_name": "reizor"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=Z-cdNY1QFrI",
+        "hide_video": false,
+        "achieved_at": "2026-11-23T04:56:41.714366Z",
+        "created_at": "2026-11-23T04:56:41.714366Z",
+        "updated_at": "2026-11-23T04:56:41.714366Z"
+      }
+    ],
+    "fetchedAt": "2026-11-30T15:23:21.892Z"
   }
 }
