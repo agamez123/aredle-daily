@@ -2374,5 +2374,21 @@
     "level_id": 143564503,
     "name": "MONHEIM",
     "position": 462
+  },
+  "1cf7e679-4c25-479b-9a8f-c45e5c5048bf": {
+    "song": "Penelope Scott - Soap",
+    "source": "songfilehub (NONG)",
+    "alt": "raccoontwoo - Traveller",
+    "level_id": 95817326,
+    "name": "SOAP",
+    "position": 1272
+  },
+  "56ac8281-de5a-40de-8f8a-e7a401d00415": {
+    "song": "F-777 - Deadlocked",
+    "source": "GD server",
+    "alt": null,
+    "level_id": 72211008,
+    "name": "Dragonlocked",
+    "position": 1607
   }
 }
