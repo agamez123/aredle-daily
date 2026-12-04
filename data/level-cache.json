@@ -41406,5 +41406,77 @@
       }
     ],
     "fetchedAt": "2026-12-01T22:35:22.714Z"
+  },
+  "68dbae85-88cb-4a65-ac8d-98243ff98abb": {
+    "publisher": {
+      "id": "731085f5-e5c7-47f6-9ac0-0549cc2e6da0",
+      "username": "2e8a21e85",
+      "global_name": "Krazyman50"
+    },
+    "verifications": [
+      {
+        "id": "358c8414-0786-41e4-9020-f9ed74fae447",
+        "submitted_by": {
+          "id": "1dcdbe8f-6bb2-4364-a851-42ad9435d3ba",
+          "username": "cobrablitz",
+          "global_name": "cobrablitz"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=FNMOjzSDGKU",
+        "hide_video": false,
+        "achieved_at": "2026-09-28T19:02:55.689018Z",
+        "created_at": "2026-09-28T19:02:55.689018Z",
+        "updated_at": "2026-09-28T19:02:55.689018Z"
+      }
+    ],
+    "fetchedAt": "2026-12-04T05:11:32.736Z"
+  },
+  "993a6939-b6bc-4136-9772-e69b1c84c87b": {
+    "publisher": {
+      "id": "15773808-42a4-425b-8b49-a0e2c21a8895",
+      "username": "rouge_yen",
+      "global_name": "royen"
+    },
+    "verifications": [
+      {
+        "id": "4daa5cda-0c8d-43ad-b5ca-bfe35ecc9e61",
+        "submitted_by": {
+          "id": "15773808-42a4-425b-8b49-a0e2c21a8895",
+          "username": "rouge_yen",
+          "global_name": "royen"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=lay0PCWDAYM",
+        "hide_video": false,
+        "achieved_at": "2026-05-21T01:31:50Z",
+        "created_at": "2026-08-16T00:23:30.294310Z",
+        "updated_at": "2026-08-16T00:23:30.294310Z"
+      }
+    ],
+    "fetchedAt": "2026-12-04T05:11:32.737Z"
+  },
+  "7b027458-cf0a-4f52-8bec-2dc03ab3b2f7": {
+    "publisher": {
+      "id": "d42558d4-aa44-4305-be8d-ddadf8a4925a",
+      "username": "c78479a06",
+      "global_name": "Fawxu"
+    },
+    "verifications": [
+      {
+        "id": "ca035cf2-4295-4bbb-8abe-d1438e9c41c7",
+        "submitted_by": {
+          "id": "d42558d4-aa44-4305-be8d-ddadf8a4925a",
+          "username": "c78479a06",
+          "global_name": "Fawxu"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=PDgheWKh4mA",
+        "hide_video": false,
+        "achieved_at": "2026-11-28T04:50:11.856253Z",
+        "created_at": "2026-11-28T04:50:11.856252Z",
+        "updated_at": "2026-11-28T04:50:11.856252Z"
+      }
+    ],
+    "fetchedAt": "2026-12-04T05:11:32.746Z"
   }
 }
