@@ -41478,5 +41478,125 @@
       }
     ],
     "fetchedAt": "2026-12-04T05:11:32.746Z"
+  },
+  "40bcb305-39c9-45e6-8e79-8e50a3964577": {
+    "publisher": {
+      "id": "659a5235-a976-44fe-a50f-de679ee1b1c3",
+      "username": "neniagd",
+      "global_name": "Nenia"
+    },
+    "verifications": [
+      {
+        "id": "4362c3bb-70bc-4dbf-85ea-1d73fbf47cba",
+        "submitted_by": {
+          "id": "d8b75f2f-650b-4c70-aba3-eaab82309b12",
+          "username": "mainlevel",
+          "global_name": "mainlevel"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/LAL-Nw6auWc?si=Cp16GwfIZ-LfGFuK",
+        "hide_video": false,
+        "achieved_at": "2026-11-10T16:35:59.591307Z",
+        "created_at": "2026-11-10T16:35:59.591307Z",
+        "updated_at": "2026-11-10T16:35:59.591307Z"
+      }
+    ],
+    "fetchedAt": "2026-12-05T13:17:11.955Z"
+  },
+  "b06f9b6f-d999-45dd-8697-b9e74b16c4ab": {
+    "publisher": {
+      "id": "cff91a91-7e3a-4b93-9a43-946037b50dde",
+      "username": "753d5a516",
+      "global_name": "TheRealDarkBlue"
+    },
+    "verifications": [
+      {
+        "id": "a1d4c8b2-6780-43b2-ab81-cecef31c0d67",
+        "submitted_by": {
+          "id": "fb8b0d55-91f1-456d-84d9-c1acbb5a486c",
+          "username": "donpologd",
+          "global_name": "Don-polo version français"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=Nav9mNOSNrU",
+        "hide_video": false,
+        "achieved_at": "2026-11-23T04:33:09.193862Z",
+        "created_at": "2026-11-23T04:33:09.193861Z",
+        "updated_at": "2026-11-23T04:33:09.193861Z"
+      }
+    ],
+    "fetchedAt": "2026-12-05T13:17:11.979Z"
+  },
+  "6025837e-1fea-47d6-9041-93d8c8c11c86": {
+    "publisher": {
+      "id": "ed5ec205-6b19-4942-8923-d5fe97652c6b",
+      "username": "a362ad042",
+      "global_name": "oleki"
+    },
+    "verifications": [
+      {
+        "id": "ba812d26-e7be-44a7-a320-118e98f7e8cd",
+        "submitted_by": {
+          "id": "aa443de9-a361-4d21-b88f-0c1aed2ffc6b",
+          "username": "crunchycroissant1575",
+          "global_name": "CrunchyCroissant"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=mYsKp-45Tho",
+        "hide_video": false,
+        "achieved_at": "2026-11-28T22:28:03.682990Z",
+        "created_at": "2026-11-28T22:28:03.682990Z",
+        "updated_at": "2026-11-28T22:28:03.682990Z"
+      }
+    ],
+    "fetchedAt": "2026-12-05T13:17:11.986Z"
+  },
+  "74b0d351-3c2c-401b-968b-55ab157382a5": {
+    "publisher": {
+      "id": "b6c80f34-eac2-462f-8e0f-65d5b4288d7d",
+      "username": "iconixxgg",
+      "global_name": "Iconixx"
+    },
+    "verifications": [
+      {
+        "id": "395da9c2-e92f-495e-adb6-4ab3d2896a6b",
+        "submitted_by": {
+          "id": "492f655c-1156-489a-b320-3e4427f123cf",
+          "username": "vergit",
+          "global_name": "Vergit"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/8S2QOJF-fdU",
+        "hide_video": false,
+        "achieved_at": "2026-11-28T17:54:02.656972Z",
+        "created_at": "2026-11-28T17:54:02.656972Z",
+        "updated_at": "2026-11-28T17:54:02.656972Z"
+      }
+    ],
+    "fetchedAt": "2026-12-05T13:17:12.450Z"
+  },
+  "a105c7d3-aec8-4e46-89a5-2b3cf82fca75": {
+    "publisher": {
+      "id": "4148cbc6-abd8-4696-84f5-98921f593d63",
+      "username": "e82dbe65c",
+      "global_name": "team4o4"
+    },
+    "verifications": [
+      {
+        "id": "b6161c9d-e981-4f75-94fa-210aad7135c2",
+        "submitted_by": {
+          "id": "ef4f61dd-6cf7-4b4b-981e-55e165fbcb86",
+          "username": "jurtling",
+          "global_name": "jurt"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=PHJzaE-kLUc&t=193",
+        "hide_video": false,
+        "achieved_at": "2026-11-23T04:41:06.094111Z",
+        "created_at": "2026-11-23T04:41:06.094111Z",
+        "updated_at": "2026-11-23T04:41:06.094111Z"
+      }
+    ],
+    "fetchedAt": "2026-12-05T13:17:12.494Z"
   }
 }
