@@ -41598,5 +41598,43 @@
       }
     ],
     "fetchedAt": "2026-12-05T13:17:12.494Z"
+  },
+  "4f5e769a-6a1f-4b2d-a7cf-11e87bbcc29d": {
+    "publisher": {
+      "id": "05459722-4e68-4324-bb31-16a9ec9a837b",
+      "username": "mysteryman_2137",
+      "global_name": "MysteryMan"
+    },
+    "verifications": [
+      {
+        "id": "447cfd5d-cccd-43b6-ac5b-f706e80b89bd",
+        "submitted_by": {
+          "id": "b382d2f6-085a-4191-92ec-f2a3d52c60b1",
+          "username": "liathecat",
+          "global_name": "Lia"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=VkEFCyrPOP4",
+        "hide_video": false,
+        "achieved_at": "2026-03-14T02:08:15Z",
+        "created_at": "2026-09-06T00:18:34.541613Z",
+        "updated_at": "2026-09-06T00:18:34.541613Z"
+      },
+      {
+        "id": "212e8664-f400-420e-979b-92f97ea68ce2",
+        "submitted_by": {
+          "id": "83888473-2ea6-49c3-a7b6-7e23171e5a92",
+          "username": "42e4b68b6",
+          "global_name": "Smiffy777"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=VkEFCyrPOP4",
+        "hide_video": false,
+        "achieved_at": "2026-09-09T16:14:37.082843Z",
+        "created_at": "2026-09-09T16:14:37.082843Z",
+        "updated_at": "2026-09-09T16:14:37.082843Z"
+      }
+    ],
+    "fetchedAt": "2026-12-07T15:14:43.517Z"
   }
 }
