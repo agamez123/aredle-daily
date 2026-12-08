@@ -82,7 +82,7 @@ export const LEVELS = [
     creator: "OniLinkGD",
     verifier: "Zoink",
     version: "2.1",
-    tags: ["XXL","NONG","Fast-Paced","Timings","Nerve Control","Wave"],
+    tags: ["XXL","NONG","Fast-Paced","Timings","Chokepoints","Unbalanced","Flow","Nerve Control","Wave"],
     description: "A former Top 1 and Onilink's first rated level, featuring incredibly difficult wave sections spread over its 3 minute runtime. Unlike most other top 1s, this level takes a very different approach to its style, theming it around the ocean and the beach with its blue and yellow colour scheme.",
   },
   {
@@ -238,7 +238,7 @@ export const LEVELS = [
     creator: "CherryTeam",
     verifier: "w3rty",
     version: "2.2",
-    tags: ["Long","Timings","Ship","Wave"],
+    tags: ["Long","Timings","Chokepoints","Unbalanced","Ship","Wave"],
     description: "Currently the second-hardest CherryTeam level on the list, featuring an intense, flashy monochromatic palette and brutal ship and wave chokepoints. The first extreme demon to use xStep as its song.",
   },
   {
@@ -250,7 +250,7 @@ export const LEVELS = [
     creator: "declanlc",
     verifier: "Wity",
     version: "2.2",
-    tags: ["Long","Circles","Timings","Chokepoints","Unbalanced","High CPS","Nerve Control","Wave"],
+    tags: ["Long","Circles","Chokepoints","Unbalanced","Nerve Control","Wave"],
     description: "Superbuffed remake of Hyper Paracosm, created by declanlc and Renn241. Notably extremely first half heavy, with most of the difficulty concentrated in the first wave parts. Sadly not the easy demon",
   },
   {
@@ -646,7 +646,7 @@ export const LEVELS = [
     creator: "Trick",
     verifier: "Trick",
     version: "2.1",
-    tags: ["XL","Clicksync","Fast-Paced","Timings","Chokepoints","High CPS","Flow","Nerve Control","Overall"],
+    tags: ["XL","Clicksync","Fast-Paced","Timings","Chokepoints","Unbalanced","High CPS","Flow","Nerve Control","Overall"],
     description: "Iconic greyscale former top 1 by CherryTeam. Loaded with classic sections like the red-orb ship and the difficult wave burst at 49%. Surprisingly not wave and ship carried.",
   },
   {
@@ -850,7 +850,7 @@ export const LEVELS = [
     creator: "Renn241",
     verifier: "bloom",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Learny","Flow","Wave","Overall"],
+    tags: ["Long","Fast-Paced","Timings","Chokepoints","Unbalanced","Learny","Flow","Wave","Overall"],
     description: "The hardest extreme in the Breaking Bad series, overall not supposed to be a serious level. Incredibly learny gameplay where everything is moving and bouncing, also filled to the brim with inside jokes. Atrocious endscreen.",
   },
   {
@@ -1222,7 +1222,7 @@ export const LEVELS = [
     creator: "MadisonYuko",
     verifier: "nei",
     version: "2.1",
-    tags: ["Long","Overall","Clicksync","Fast-Paced","Chokepoints","High CPS"],
+    tags: ["Long","Clicksync","Fast-Paced","Chokepoints","Learny","High CPS","Overall"],
     description: "An extremely flashy, fast-paced and high cps sequel to Twilight. Consists of a vague space theme and brief misaligned dual section. Supposedly a collage of Yuko's older levels. ",
   },
   {
@@ -1342,7 +1342,7 @@ export const LEVELS = [
     creator: "APTeamOfficial",
     verifier: "Xanii",
     version: "2.1",
-    tags: ["XL","Circles","Chokepoints","Wave"],
+    tags: ["XL","Circles","Chokepoints","Nerve Control","Wave"],
     description: "Superbuffed Sonic Wave remake hosted by APTeam and Riot. 5 verifiers were involved and the level was briefly unrated because of its infamous 69% crash trigger that could corrupt save data. Supposedly, Riot hosted this megacollab because he felt the original Sonic Wave was \"boring\".",
   },
   {
@@ -1438,7 +1438,7 @@ export const LEVELS = [
     creator: "HangerLord",
     verifier: "Helix (LGGD)",
     version: "2.1",
-    tags: ["Long","Clicksync","Fast-Paced","Learny","High CPS","Wave"],
+    tags: ["Long","Clicksync","Learny","High CPS","Ship","Wave","Overall"],
     description: "Claustrophobic monochrome extreme with subtle blue/purple accents. Uses a memorably strange industrial song matching the unconventional name and detailed mechanical designs. Initially, it was supposed to be top 10, but was nerfed to roughly top 25 to prioritize playability. ",
   },
   {
@@ -1654,7 +1654,7 @@ export const LEVELS = [
     creator: "Woofel GD",
     verifier: "Breakcore",
     version: "2.2",
-    tags: ["Long","Clicksync","Learny","Ship","Wave","Overall"],
+    tags: ["Long","Clicksync","Chokepoints","Learny","Ship","Wave","Overall"],
     description: null,
   },
   {
@@ -1666,7 +1666,7 @@ export const LEVELS = [
     creator: "YeldA",
     verifier: "YeldA",
     version: "2.2",
-    tags: ["Medium","NONG"],
+    tags: ["Medium","NONG","Timings","Slow-Paced","Ball"],
     description: null,
   },
   {
@@ -1750,7 +1750,7 @@ export const LEVELS = [
     creator: "Amplitron",
     verifier: "Amplitron",
     version: "2.2",
-    tags: ["Long","Clicksync","Fast-Paced","Chokepoints","Unbalanced","Learny","High CPS","Flow","Nerve Control","Ship","Overall"],
+    tags: ["Long","Clicksync","Fast-Paced","Unbalanced","High CPS","Flow","Ship","Wave","Overall"],
     description: "An Amplitron solo with a floral theme that features a PinkPantheress song. It focuses primarily on high CPS with an abundance of triple clicks and difficult wave bursts. Contains a notable ship at 16% and is widely considered to be second half heavy.",
   },
   {
@@ -1810,7 +1810,7 @@ export const LEVELS = [
     creator: "nikoberry",
     verifier: "Whizkid05",
     version: "2.2",
-    tags: ["Long","NONG","Timings","Nerve Control","Cube","Ship"],
+    tags: ["Long","NONG","Timings","Slow-Paced","Nerve Control","Cube","Ship"],
     description: "A blue space themed extreme demon that took nearly a year and a half to get rated. Its song and decoration make for a cozy atmosphere, with the intensity picking up in a brutal ship section that spans over half the levels length, and also considered to be the hardest ship part in any rated level.\n",
   },
   {
@@ -1870,7 +1870,7 @@ export const LEVELS = [
     creator: "Endlevel",
     verifier: "vaen",
     version: "2.1",
-    tags: ["Long","NONG","Fast-Paced","Timings","Unbalanced","Learny","High CPS","Nerve Control"],
+    tags: ["Long","NONG","Fast-Paced","Timings","Chokepoints","Unbalanced","Learny","High CPS","Nerve Control","Cube"],
     description: "Megacollab and superbuffed combination of kowareta and unrated extreme Shibireta. Many community members on Twitter were advocating for Fragile to get rated, starting the popular #RateFragile hashtag.",
   },
   {
@@ -1882,7 +1882,7 @@ export const LEVELS = [
     creator: "Roadbose",
     verifier: "Sangalchi",
     version: "1.9",
-    tags: ["1.9PS","XL","Nerve Control","Ship","Wave"],
+    tags: ["1.9PS","XL","Slow-Paced","Nerve Control","Ship","Wave"],
     description: "Roadbose's sendoff to the ICE Carbon series; a core-styled level built in the 1.9GDPS with symmetrical structuring, abstract shapes and highly detailed designs. Its 2m 30s runtime consists of difficult ship and wave sections, separated in the middle by a minute-long guitar solo interlude with easier gameplay.",
   },
   {
@@ -1906,7 +1906,7 @@ export const LEVELS = [
     creator: "DreamTide",
     verifier: "LordVadercraft",
     version: "2.2",
-    tags: ["XXL+","Nerve Control"],
+    tags: ["XXL+","Learny","Nerve Control","Overall"],
     description: "XXXL 70-person megacollab hosted by DreamTide. Originally was intended to be a joke level, but ended up being higher quality than expected. Consists of loosely 2.0 design styled decoration with relentlessly high energy gameplay and limited breaks. Notably uses the entirety of its song while taking pride in its inclusivity and well-playtested gameplay. Reportedly captures the difficulty of trying not to laugh during a Silent Lunch.",
   },
   {
@@ -1954,7 +1954,7 @@ export const LEVELS = [
     creator: "Jenkins",
     verifier: "aeon",
     version: "2.1",
-    tags: ["Long","Clicksync","Unbalanced","Learny","Duals"],
+    tags: ["Long","Clicksync","Fast-Paced","Unbalanced","Learny","Nerve Control","Duals"],
     description: "Extremely frantic and high-energy level with incredibly flashy effects and designs. Contains a memorable dual wave at 23% along with other quirky click-sync gameplay gimmicks and a very hard ending. The music collective 'siximpala' created the song and significantly helped plan the level's visuals.",
   },
   {
@@ -2122,7 +2122,7 @@ export const LEVELS = [
     creator: "Kaza",
     verifier: "bnuuy",
     version: "2.2",
-    tags: ["Long","Fast-Paced","Learny","High CPS","Wave"],
+    tags: ["Long","Clicksync","Fast-Paced","Learny","High CPS","Wave"],
     description: "A rapid-paced extreme collab which contains mainly vibrant blue, purple and pink coloring and a variety of eye-catching effects that capture the intensity of the level's song. The gameplay is very well-regarded despite the challenge it provides. The wave parts are considered to be the most difficult, and the level requires a high amount of CPS.",
   },
   {
@@ -2434,7 +2434,7 @@ export const LEVELS = [
     creator: "wokecat",
     verifier: "Sword",
     version: "2.1",
-    tags: ["XL","Timings","Chokepoints","Learny","Slow-Paced","Cube","Ship","UFO","Spider","Mirror"],
+    tags: ["XL","Timings","Chokepoints","Learny","Slow-Paced","Cube","Ship","UFO","Mirror"],
     description: "Unique XL level with a loose northern lights theme in the beginning, turning into a fast-paced and more modern-esque flurry of color. Memorable for the 2nd half being mirrored, making the gameplay significantly more difficult to learn. Includes a floaty progressive breakbeat song to match its unique visuals.",
   },
   {
@@ -2686,7 +2686,7 @@ export const LEVELS = [
     creator: "Tornabro",
     verifier: "meanmemo",
     version: "2.2",
-    tags: ["Medium","Clicksync","Fast-Paced","Learny","High CPS","Wave"],
+    tags: ["Medium","Clicksync","Fast-Paced","Chokepoints","Learny","High CPS","Flow","Wave"],
     description: "Fast-paced glowy design level that wears its hazy, Icedcave-inspired atmosphere on its sleeve. Contains an incredibly difficult first half with brutal waves and well-liked flowy clicksync gameplay throughout.",
   },
   {
@@ -2822,10 +2822,22 @@ export const LEVELS = [
     description: "1.9PS Oblivion inspired megacollab with medium length clicksync gameplay, using Red Haze by Creo. Had a planned nerfdate that never ended up coming out.",
   },
   {
+    id: "e9d6b403-32df-446a-be0c-a9f5af4a6937",
+    level_id: 55624478,
+    name: "Ragnarok",
+    position: 236,
+    song: "soclb - Infertehno 2",
+    creator: "knobbelboy",
+    verifier: "Technical",
+    version: "2.1",
+    tags: ["XXL","Timings","Chokepoints","Unbalanced","Slow-Paced","Nerve Control","Cube","Ship","Wave","Overall"],
+    description: "An XXL megacollab 3 years in the making. The level doesn't follow a consistent theme, but it stands out with a darker color palette and design, with its intensity picking up in the second half. Its balancing didn't age very well, with the second half being notably harder, specially Enlex's part.",
+  },
+  {
     id: "9cd69551-5af8-4ba2-bf38-36dab4a58ccc",
     level_id: 58150142,
     name: "Akashic Records",
-    position: 236,
+    position: 237,
     song: "Carnivores",
     creator: "VoTcHi",
     verifier: "VoTcHi",
@@ -2837,7 +2849,7 @@ export const LEVELS = [
     id: "dca1d324-90a4-431d-9bc8-07a934835a5d",
     level_id: 91042484,
     name: "Sides Of My Mind (Solo)",
-    position: 237,
+    position: 238,
     song: "Koraii - Scarlet",
     creator: "MaxxoRMeN",
     verifier: "Rqd",
@@ -2849,7 +2861,7 @@ export const LEVELS = [
     id: "0bbbbb10-a47d-4cab-ae1d-94a50696651c",
     level_id: 85670310,
     name: "Horros (Solo)",
-    position: 238,
+    position: 239,
     song: "Spaze - Arrival Demo",
     creator: "Shrc",
     verifier: "Ryclix",
@@ -2861,25 +2873,13 @@ export const LEVELS = [
     id: "973cb151-6642-4a06-a0dd-4e26f8a1404d",
     level_id: 104464785,
     name: "Ykds1479ymdppr",
-    position: 239,
+    position: 240,
     song: "Tiptoe",
     creator: "Kapycta999",
     verifier: "BONN GD",
     version: "2.2",
     tags: ["Long","Chokepoints","Learny","Ship","Wave"],
     description: "A former list extreme themed around sleep paralysis. Its uncanny SFX and shader usage compliment its theme really well. The gameplay is mostly clicksync based with it culminating to a brutal ending wave part, followed by a nerve wracking final click. ",
-  },
-  {
-    id: "e9d6b403-32df-446a-be0c-a9f5af4a6937",
-    level_id: 55624478,
-    name: "Ragnarok",
-    position: 240,
-    song: "soclb - Infertehno 2",
-    creator: "knobbelboy",
-    verifier: "Technical",
-    version: "2.1",
-    tags: ["XXL","Chokepoints","Unbalanced","Nerve Control","Overall"],
-    description: "An XXL megacollab 3 years in the making. The level doesn't follow a consistent theme, but it stands out with a darker color palette and design, with its intensity picking up in the second half. Its balancing didn't age very well, with the second half being notably harder, specially Enlex's part.",
   },
   {
     id: "c9062aa5-2ee5-4957-802e-fddfbd4f1182",
@@ -3082,7 +3082,7 @@ export const LEVELS = [
     creator: "bims",
     verifier: "bims",
     version: "2.2",
-    tags: ["Long","2P","Timings"],
+    tags: ["Long","2P","Timings","Gimmicky","Overall"],
     description: null,
   },
   {
@@ -3154,7 +3154,7 @@ export const LEVELS = [
     creator: "Water",
     verifier: "Water",
     version: "2.2",
-    tags: ["Long","Timings","Chokepoints","Gimmicky","Cube"],
+    tags: ["Long","Timings","Chokepoints","Gimmicky","Slow-Paced","Cube"],
     description: "The hardest rated cube-only level at the time of its release. Takes major inspiration from Dump and DsinK. Has precise orb timings, and some silly Spongebob characters near the end.",
   },
   {
@@ -3370,7 +3370,7 @@ export const LEVELS = [
     creator: "NindyBK",
     verifier: "noxium",
     version: "2.1",
-    tags: ["XL","Timings","Nerve Control","Cube","Ship","Overall"],
+    tags: ["XL","Timings","Chokepoints","Unbalanced","Nerve Control","Cube","Ship","Overall"],
     description: null,
   },
   {
@@ -3418,7 +3418,7 @@ export const LEVELS = [
     creator: "Zeptrus",
     verifier: "skycrab",
     version: "2.1",
-    tags: ["Long","NONG","Fast-Paced","Wave"],
+    tags: ["Long","NONG","Fast-Paced","Unbalanced","Wave"],
     description: null,
   },
   {
@@ -3502,7 +3502,7 @@ export const LEVELS = [
     creator: "HangerLord",
     verifier: "Helix (LGGD)",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Timings","Learny","High CPS","Flow","Ship","Wave"],
+    tags: ["Long","Fast-Paced","Timings","Unbalanced","Learny","High CPS","Flow","Ship","Wave"],
     description: " Space-themed extreme created by Hangerlord known for fast paced consistent gameplay and rapid transitions highlighting wave and ship. This level was inspired by Trueffet and Cosmic Cyclone.",
   },
   {
@@ -3526,7 +3526,7 @@ export const LEVELS = [
     creator: "LIEB",
     verifier: "Zeronium",
     version: "2.1",
-    tags: ["Long","Clicksync","Fast-Paced","Timings","Learny","High CPS","Flow","Cube","Ball","UFO"],
+    tags: ["Long","Clicksync","Fast-Paced","Timings","Chokepoints","Learny","High CPS","Flow","Cube","Ball","UFO"],
     description: "The first installment of the ATOMIC CANNON series and Lieb's first solo level after eight years. The level is inspired by Intercept by Viprin and features fast-paced and high cps gameplay. The final ball also references 8 levels Lieb collaborated on back in the 1.9 era.",
   },
   {
@@ -3538,7 +3538,7 @@ export const LEVELS = [
     creator: "notes",
     verifier: "Kaza",
     version: "2.1",
-    tags: ["Long","Clicksync","Fast-Paced","Timings","Chokepoints","Learny","High CPS","Cube","Ship","Wave"],
+    tags: ["Long","Clicksync","Fast-Paced","Timings","Chokepoints","Learny","High CPS","Flow","Cube","Ship","Wave"],
     description: "Very well received foggy level with fast muscle memory based gameplay and a simple randomiser at the end",
   },
   {
@@ -3850,7 +3850,7 @@ export const LEVELS = [
     creator: "GiggsRH",
     verifier: "ZeusGD",
     version: "2.1",
-    tags: ["Long","NONG","Timings","Chokepoints","Cube"],
+    tags: ["Long","NONG","Timings","Chokepoints","Slow-Paced","Cube"],
     description: "A level made by GiggsRH and Koopazu. This level used to be the hardest cube-only level, featuring precise cube timings, chokepoints and an unforgiving second half. The song is made by the popular indie pop band Kero Kero Bonito. Anyone going for this will certainly have their cube skills put to test!",
   },
   {
@@ -3862,7 +3862,7 @@ export const LEVELS = [
     creator: "Dorami",
     verifier: "Dorami",
     version: "2.1",
-    tags: ["XL","Fast-Paced","Timings","Chokepoints","Unbalanced","Learny","Flow","Nerve Control","Overall"],
+    tags: ["XL","Fast-Paced","Timings","Chokepoints","Unbalanced","Nerve Control","Overall"],
     description: "Iconic former top 10 Dorami megacollab. Extremely unbalanced and quirky with many inconsistencies in both design and gameplay, with JonathanGD and Spectex’s parts infamous for being major difficulty spikes.",
   },
   {
@@ -3993,8 +3993,8 @@ export const LEVELS = [
     song: null,
     creator: "TheBigCheese69",
     verifier: "TheBigCheese69",
-    version: null,
-    tags: ["NONG"],
+    version: "2.2",
+    tags: ["Long","NONG","Slow-Paced","Robot"],
     description: null,
   },
   {
@@ -4090,7 +4090,7 @@ export const LEVELS = [
     creator: "OliSW",
     verifier: "MiniShoey",
     version: "2.1",
-    tags: ["Long","Overall","Timings","Chokepoints"],
+    tags: ["Long","Clicksync","Timings","Chokepoints","Nerve Control","Overall"],
     description: "This level has a hot/cold theme and is based around a map from Flood Escape 2. Has a brutal ship/wave at the drop and a difficult swing-copter near the middle of the level. There is also a memory part based on a previous level by OliSW, Ulon.",
   },
   {
@@ -4318,7 +4318,7 @@ export const LEVELS = [
     creator: "l4tezk",
     verifier: "l4tezk",
     version: "2.1",
-    tags: ["Long","NONG","Clicksync","Fast-Paced","Learny","Overall"],
+    tags: ["Long","NONG","Clicksync","Fast-Paced","Timings","Learny","Ship","Wave","Overall"],
     description: "Atmospheric cosmic-themed extreme consisting of high-cps clicksync gameplay and clean designs/effects. Memorable for Flaxy's slanted part at 35% as well as the fantastic song choice.",
   },
   {
@@ -4702,7 +4702,7 @@ export const LEVELS = [
     creator: "KiiwiStrawberry",
     verifier: "Morphirot",
     version: "2.2",
-    tags: ["XXL+","Nerve Control"],
+    tags: ["XXL+","Timings","Learny","Nerve Control","Overall"],
     description: "Pen apple Pineapple apple Pen",
   },
   {
@@ -4954,7 +4954,7 @@ export const LEVELS = [
     creator: "icedcave",
     verifier: "Spamdrew",
     version: "2.1",
-    tags: ["Medium","Overall","Chokepoints","Wave"],
+    tags: ["Medium","Timings","Chokepoints","Wave","Overall"],
     description: "A 48 second level started by ozpectro and finished by Icedcave and Nobody. It features a lot of fast paced gameplay and ends in an infamously difficult wave.",
   },
   {
@@ -5698,7 +5698,7 @@ export const LEVELS = [
     creator: "Rustam",
     verifier: "Sunix",
     version: "2.1",
-    tags: ["Long","Chokepoints","Unbalanced","High CPS","Wave","Old Swing"],
+    tags: ["Long","Timings","Chokepoints","Unbalanced","High CPS","Wave","Old Swing"],
     description: "A level that came from a denied part for Yatagarasu, which Rustam expanded on to make a full level. The decoration uses a hell theme with recognizable artworks. ToshDeluxe superbuffed and hack-verified the level, which later became one of the most infamous hacker exposals.",
   },
   {
@@ -5710,7 +5710,7 @@ export const LEVELS = [
     creator: "Jeyzor",
     verifier: "Jeyzor",
     version: "2.1",
-    tags: ["Long","Learny","Duals"],
+    tags: ["Long","Timings","Chokepoints","Learny","Gimmicky","Duals"],
     description: "Quirky Jeyzor level known for its unique designs and fancy transitions. The gameplay is entirely made of duals besides one transition.",
   },
   {
@@ -5974,7 +5974,7 @@ export const LEVELS = [
     creator: "Sillow",
     verifier: "Sillow",
     version: "2.1",
-    tags: ["XL","Circles","Unbalanced","Learny","Nerve Control","Wave","Old Swing","Duals","Overall"],
+    tags: ["XL","Circles","Unbalanced","Learny","Nerve Control","Wave","Old Swing","Duals"],
     description: "One of the longest nine circles extremes with a highly diverse skillset range. Has a high quality orange design style with a lot of character, featuring many creatures and monsters, and even has a snake that you fly through. Gets gradually harder and faster paced as the level progresses, and features hard asymmetrical duals.",
   },
   {
@@ -6106,7 +6106,7 @@ export const LEVELS = [
     creator: "AleeXhey",
     verifier: "TheyCallMeEvan",
     version: "2.2",
-    tags: ["XXL+","Unbalanced","Memory","Slow-Paced","Nerve Control","Overall"],
+    tags: ["XXL+","Unbalanced","Learny","Memory","Slow-Paced","Nerve Control","Overall"],
     description: "A nine minute long emotionally powerful level that took over six years to complete. The first third is noticeably harder, but there is still tough gameplay very far into the level. A tribute to TSGuy, may he rest in peace.",
   },
   {
@@ -6778,7 +6778,7 @@ export const LEVELS = [
     creator: "Zeronium",
     verifier: "Zeronium",
     version: "2.2",
-    tags: ["Long","Clicksync","Fast-Paced","Timings","Learny","High CPS","Gimmicky","Flow","Cube","Overall"],
+    tags: ["Long","Clicksync","Fast-Paced","Timings","Learny","High CPS","Flow","Cube","Overall"],
     description: "A pure solo extreme one year in the making, notable for its high-CPS clicksync gameplay, an incredibly mesmerising dual and its colour bass-complextro hybrid song. It focuses heavily on song representation, and uses editor particles, bright flashes, screen effects, complementary colours and player movements to create the vibe of a loud EDM disco party.",
   },
   {
@@ -6958,7 +6958,7 @@ export const LEVELS = [
     creator: "TGI",
     verifier: "TGI",
     version: "2.1",
-    tags: ["Long","Learny","Gimmicky","Chokepoints","High CPS"],
+    tags: ["Long","Learny","Gimmicky","Chokepoints"],
     description: "The first and only megacollaboration by Team Caliber, with gimmicky gameplay and dark, greyscale decoration. Known for the last 20%, which is significantly harder than the rest of the level.",
   },
   {
@@ -7102,7 +7102,7 @@ export const LEVELS = [
     creator: "KrmaL",
     verifier: "KrmaL",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Timings","Chokepoints","Unbalanced","Gimmicky","Nerve Control","Cube","Duals","Overall"],
+    tags: ["Long","Fast-Paced","Timings","Chokepoints","Unbalanced","Nerve Control","Cube","Duals"],
     description: "Former top 10 solo level by KrmaL. Initially this level was harder and being verified in secret, but after the level was leaked through a hack, KrmaL verified and released a nerfed version. This level got Creo well known within the community. The gameplay is gimmicky and extremely predrop carried.",
   },
   {
@@ -7306,7 +7306,7 @@ export const LEVELS = [
     creator: "kuip",
     verifier: "crusso",
     version: "2.2",
-    tags: ["Long","Clicksync","Chokepoints","High CPS","Ship","Wave"],
+    tags: ["Long","Clicksync","Chokepoints","Learny","High CPS","Ship","Wave"],
     description: null,
   },
   {
@@ -7510,7 +7510,7 @@ export const LEVELS = [
     creator: "Arb",
     verifier: "Blankb",
     version: "2.1",
-    tags: ["XXL","Nerve Control"],
+    tags: ["XXL","Nerve Control","Overall"],
     description: null,
   },
   {
@@ -7678,7 +7678,7 @@ export const LEVELS = [
     creator: "Andromity",
     verifier: "somnium",
     version: "2.2",
-    tags: ["XL","Learny"],
+    tags: ["XL","Clicksync","Fast-Paced","Learny","Gimmicky","Nerve Control"],
     description: "Vibrant solo extreme making good use of shaders and 2.2 triggers. Consists of bright flashes, unique designs and complex color schemes. With an enjoyment rating of over 90, the 12 playtesters clearly did their job well!",
   },
   {
@@ -7750,7 +7750,7 @@ export const LEVELS = [
     creator: "YoReid",
     verifier: "YoReid",
     version: "2.1",
-    tags: ["XL","Fast-Paced","Timings","Learny","High CPS","Gimmicky","Bossfight","Cube","Ship","Overall"],
+    tags: ["XL","Fast-Paced","Timings","Learny","High CPS","Gimmicky","Bossfight","Ship","Overall"],
     description: "A very fast-paced, mini-only solo extreme themed around the Sulphurous Sea from Terraria's Calamity Mod, with a blocky visual style and progressing through the layers of the Abyss, ending off on a randomised bossfight against the Primordial Wyrm. Praised in the community for its well-flowing gameplay and stunning level of detail.",
   },
   {
@@ -8182,7 +8182,7 @@ export const LEVELS = [
     creator: "Stilluetto",
     verifier: "Stilluetto",
     version: "2.1",
-    tags: ["XXL+","Nerve Control"],
+    tags: ["XXL+","Fast-Paced","Chokepoints","Nerve Control","Overall"],
     description: "Legendary extreme demon with a very rich history. The original version created by Hota1991 had around a million objects, the most out of any level of its time. Because of how laggy the level was for most people, Stilluetto created an nerfed optimized version, cutting the object count in half. The original version was rated twice on accident, once in 2023 and again in 2026 right before the optimized version got rated. The level is split into nine parts, each exploring a different part of hell.",
   },
   {
@@ -8410,7 +8410,7 @@ export const LEVELS = [
     creator: "Howler",
     verifier: "Laughingg",
     version: "2.2",
-    tags: ["Long","Chokepoints"],
+    tags: ["Long","Fast-Paced","Chokepoints","Learny","High CPS","Cube","Duals"],
     description: "",
   },
   {
@@ -8806,7 +8806,7 @@ export const LEVELS = [
     creator: "MaxiKD",
     verifier: "YakobNugget",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Slow-Paced","Overall"],
+    tags: ["Long","Clicksync","Fast-Paced","Timings","Ship","Ball"],
     description: null,
   },
   {
@@ -9550,7 +9550,7 @@ export const LEVELS = [
     creator: "Stormfly",
     verifier: "Stormfly",
     version: "2.1",
-    tags: ["Long","Cube","Ship","Mirror","Timings","Learny","Chokepoints"],
+    tags: ["Long","Timings","Chokepoints","Unbalanced","Mirror","Cube","Ship"],
     description: "A Stormfly megacollab remake of Silent clubstep, containing almost identical gameplay, albeit heavily nerfed.",
   },
   {
@@ -9706,7 +9706,7 @@ export const LEVELS = [
     creator: "Tim1K",
     verifier: "DarkTD",
     version: "2.1",
-    tags: ["XXL","NONG","Fast-Paced","Timings","Chokepoints","Learny","Nerve Control","Ship"],
+    tags: ["XXL","NONG","Clicksync","Fast-Paced","Timings","Chokepoints","Learny","Nerve Control","Ship"],
     description: null,
   },
   {
@@ -9766,7 +9766,7 @@ export const LEVELS = [
     creator: "angel",
     verifier: "angel",
     version: "2.2",
-    tags: ["XXL+","Nerve Control"],
+    tags: ["XXL+","Timings","Nerve Control"],
     description: null,
   },
   {
@@ -10402,7 +10402,7 @@ export const LEVELS = [
     creator: "iiLuna",
     verifier: "s3batr0nic",
     version: "2.1",
-    tags: ["Long","NONG","Fast-Paced","Learny","High CPS","Flow"],
+    tags: ["Long","NONG","Clicksync","Fast-Paced","Learny","High CPS","Flow"],
     description: "Turqoise and cyan colored level with somewhat high cps sync gameplay. The main difficulty comes from the drop. Resembles one of the 'reta' levels to some extent. ",
   },
   {
@@ -10570,7 +10570,7 @@ export const LEVELS = [
     creator: "Renn241",
     verifier: "Blankb",
     version: "2.2",
-    tags: ["XXL+","Chokepoints","Unbalanced","Gimmicky","Nerve Control","Overall"],
+    tags: ["XXL+","Unbalanced","Nerve Control","Overall"],
     description: "A 55-minute level that features mostly 6-7 star gameplay over its extremely long runtime, with decoration built using 2.2 effects and triggers to avoid a high object count. It changes themes and energy a lot throughout to represent the song, and increases in difficulty during the final 12%.",
   },
   {
@@ -10702,7 +10702,7 @@ export const LEVELS = [
     creator: "Pennutoh",
     verifier: "Golden",
     version: "2.1",
-    tags: ["XL","NONG","Clicksync","Fast-Paced","Chokepoints","Learny","High CPS","Gimmicky","Wave","Overall"],
+    tags: ["XL","NONG","Clicksync","Fast-Paced","Chokepoints","Learny","High CPS","Wave","Overall"],
     description: null,
   },
   {
@@ -11001,8 +11001,8 @@ export const LEVELS = [
     song: "~NK~ All At Once",
     creator: "Airu7",
     verifier: "Aldia",
-    version: "2.2",
-    tags: ["Long"],
+    version: "1.9",
+    tags: ["1.9PS","Long","Chokepoints","Ship","Wave"],
     description: null,
   },
   {
@@ -11734,7 +11734,7 @@ export const LEVELS = [
     creator: "KlaurosssS",
     verifier: "Dorami",
     version: "2.1",
-    tags: ["Long","NONG","Chokepoints","High CPS","Flow","Ship","Wave"],
+    tags: ["Long","NONG","Fast-Paced","Chokepoints","High CPS","Flow","Ship","Wave"],
     description: null,
   },
   {
@@ -11914,7 +11914,7 @@ export const LEVELS = [
     creator: "ivyteal",
     verifier: "ivyteal",
     version: "2.1",
-    tags: ["Medium","Clicksync","Fast-Paced","Timings","Learny","High CPS","Duals"],
+    tags: ["Medium","Clicksync","Fast-Paced","Timings","Learny","High CPS","Flow","Duals"],
     description: "Solo layout-styled flow level by with a deep blue and black color scheme. Contains difficult duals and timings, and keeps a constant fast pace throughout. Is generally well received.",
   },
   {
@@ -11986,7 +11986,7 @@ export const LEVELS = [
     creator: "Insidee",
     verifier: "Insidee",
     version: "2.2",
-    tags: ["XL","Clicksync","Learny","Gimmicky","Nerve Control","Duals","Overall"],
+    tags: ["XL","Clicksync","Unbalanced","Learny","Nerve Control","Duals","Overall"],
     description: "Minimalist solo extreme telling an abstract story about grief. Features creative dual-based gameplay, representing two separate individuals. Garnered controversy for being rated despite its simplicity, though it is extremely well received among victors.",
   },
   {
@@ -12262,7 +12262,7 @@ export const LEVELS = [
     creator: "notcyanide",
     verifier: "Lupo",
     version: "2.2",
-    tags: ["XXL+","NONG","Nerve Control","Overall"],
+    tags: ["XXL+","NONG","Nerve Control","Ship","Overall"],
     description: null,
   },
   {
@@ -12358,7 +12358,7 @@ export const LEVELS = [
     creator: "Imjum",
     verifier: "Doli",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Chokepoints","Learny","Wave"],
+    tags: ["Long","Fast-Paced","Timings","Chokepoints","Learny","Wave","Overall"],
     description: null,
   },
   {
@@ -12454,7 +12454,7 @@ export const LEVELS = [
     creator: "korviid",
     verifier: "SlightliFizzi",
     version: "2.1",
-    tags: ["XL","NONG","Timings","Chokepoints","Slow-Paced","Nerve Control","Robot"],
+    tags: ["XXL","NONG","Timings","Chokepoints","Slow-Paced","Nerve Control","Robot"],
     description: "Atmospheric & monochromatic robot-only extreme with a gloomy song by The Neighborhood. Takes subtle inspiration from Zylenox, featuring a fast-paced climax.",
   },
   {
@@ -12694,7 +12694,7 @@ export const LEVELS = [
     creator: "xSmokes",
     verifier: "xSmokes",
     version: "2.0",
-    tags: ["Long","Timings","Chokepoints","Ball","Overall"],
+    tags: ["Long","Timings","Chokepoints","Overall"],
     description: null,
   },
   {
@@ -12874,7 +12874,7 @@ export const LEVELS = [
     creator: "Zylenox",
     verifier: "Zylenox",
     version: "2.1",
-    tags: ["Long","High CPS","Gimmicky","Slow-Paced","Ship","Wave"],
+    tags: ["Long","High CPS","Slow-Paced","Ship","Wave"],
     description: null,
   },
   {
@@ -12898,7 +12898,7 @@ export const LEVELS = [
     creator: "-",
     verifier: "-",
     version: "2.1",
-    tags: ["Medium","Timings","Learny","Duals","Overall"],
+    tags: ["Medium","Timings","Chokepoints","Unbalanced","Learny","Memory","Gimmicky","Duals","Overall"],
     description: null,
   },
   {
@@ -13402,7 +13402,7 @@ export const LEVELS = [
     creator: "ItsXZ",
     verifier: "plimbus",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Flow","Ship","Overall"],
+    tags: ["Long","Fast-Paced","Timings","Flow","Ship","Overall"],
     description: null,
   },
   {
@@ -13654,7 +13654,7 @@ export const LEVELS = [
     creator: "Zafkiel7",
     verifier: "Nexus",
     version: "2.2",
-    tags: ["XL","NONG","Clicksync","Learny","Flow","Duals"],
+    tags: ["XL","NONG","Clicksync","Learny","Flow","Nerve Control","Duals"],
     description: null,
   },
   {
@@ -14110,7 +14110,7 @@ export const LEVELS = [
     creator: "vortrox",
     verifier: "Technical",
     version: "2.1",
-    tags: ["Long","NONG","Flow","Overall"],
+    tags: ["Long","NONG","Flow","Duals","Overall"],
     description: "An easy extreme demon megacollab hosted by Vortrox to celebrate the success of his “GD news” video series on Youtube. It contains unique well-rounded flow gameplay. ",
   },
   {
@@ -14170,7 +14170,7 @@ export const LEVELS = [
     creator: "J27Blaze",
     verifier: "beary",
     version: "2.1",
-    tags: ["Long","Timings","Chokepoints","Cube"],
+    tags: ["Long","Timings","Chokepoints","Slow-Paced","Cube"],
     description: "Ruins themed level with calm deco and gameplay, mainly based in slow timings of cube and robot, it has surprisingly hard parts for its placement due to the duration of the level.",
   },
   {
@@ -14218,7 +14218,7 @@ export const LEVELS = [
     creator: "para",
     verifier: "aeon",
     version: "2.2",
-    tags: ["Long","NONG","Clicksync","Fast-Paced","Unbalanced","Gimmicky","Duals"],
+    tags: ["Long","NONG","Clicksync","Fast-Paced","Unbalanced","Duals"],
     description: "The second half is a bit harder than the first",
   },
   {
@@ -14398,7 +14398,7 @@ export const LEVELS = [
     creator: "Elvii",
     verifier: "Artu",
     version: "2.1",
-    tags: ["Long","NONG","High CPS","Ship"],
+    tags: ["Long","NONG","High CPS","Flow","Ship"],
     description: null,
   },
   {
@@ -14614,7 +14614,7 @@ export const LEVELS = [
     creator: "Joker179114",
     verifier: "LordVadercraft",
     version: "2.1",
-    tags: ["Long","NONG","Fast-Paced","High CPS","Clicksync","Flow"],
+    tags: ["Long","NONG","Clicksync","Fast-Paced","Chokepoints","High CPS","Flow"],
     description: null,
   },
   {
@@ -14686,7 +14686,7 @@ export const LEVELS = [
     creator: "spark",
     verifier: "spark",
     version: "2.2",
-    tags: ["Long","Ship"],
+    tags: ["Long","Fast-Paced","Ship"],
     description: "Ship only extreme demon that focuses solely on practicing the new 2.2 ship physics, meaning most of the gameplay is upside down, with some gimmicky parts and duals.\n",
   },
   {
@@ -14914,7 +14914,7 @@ export const LEVELS = [
     creator: "lazer",
     verifier: "lazer",
     version: "2.2",
-    tags: ["XL","NONG","Learny","High CPS","Gimmicky","Cube","Wave"],
+    tags: ["XL","NONG","Unbalanced","Learny","High CPS","Gimmicky","Cube","Wave"],
     description: "Solo extreme by lazer that repeats sections of a small amount of gameplay, unlocking more sections when the time signature in the song changes. Difficulty spikes at the 60% wave.",
   },
   {
@@ -15106,7 +15106,7 @@ export const LEVELS = [
     creator: "SkyJax",
     verifier: "SkyJax",
     version: "2.0",
-    tags: ["Medium","Chokepoints","Unbalanced","Gimmicky","Cube","Wave","Old Swing"],
+    tags: ["Medium","Chokepoints","Unbalanced","Cube","Wave","Old Swing"],
     description: "Former hack verified top 1 by Ozpectro, later reverified legitimately by SkyJax after being unrated. Overall plays like a high end insane demon except for the iconic, extremely hard wave around 50%. Also has a gimmicky dual ship which some find awkward, and a handful of bugs to avoid. We love Fexty!",
   },
   {
@@ -15154,7 +15154,7 @@ export const LEVELS = [
     creator: "Alph",
     verifier: "NathanYAY",
     version: "2.1",
-    tags: ["Long","2P","Learny"],
+    tags: ["Long","2P","Fast-Paced","Learny"],
     description: "A 2-player level, a part of the gang trilogy. The level's name is meant to be a British version of Based Gang. Has a key you can collect to turn the bossfight icons into the Bass Cave demon.",
   },
   {
@@ -15226,7 +15226,7 @@ export const LEVELS = [
     creator: "TheRealDarkBlue",
     verifier: "Don-polo version français",
     version: "2.2",
-    tags: ["Long","Timings","Slow-Paced","Wave","Overall"],
+    tags: ["Long","Timings","Slow-Paced","Wave","Robot","Overall"],
     description: null,
   },
   {
@@ -15346,7 +15346,7 @@ export const LEVELS = [
     creator: "nikoberry",
     verifier: "nikoberry",
     version: "2.2",
-    tags: ["Long","NONG","Timings","Learny","Memory","Slow-Paced"],
+    tags: ["Long","NONG","Clicksync","Timings","Chokepoints","Unbalanced","Learny","Memory","Slow-Paced","Ship","Spider"],
     description: "LOW CORTISOL BOOBAWAMBA",
   },
   {
@@ -15418,7 +15418,7 @@ export const LEVELS = [
     creator: "Zoink Doink",
     verifier: "snowkeo",
     version: "2.2",
-    tags: ["Long","NONG","Timings","Overall"],
+    tags: ["Long","NONG","Clicksync","Timings","Learny","Overall"],
     description: "A Zoink Doink collab that was in the works for more than 3 years, featuring extremely learny clicksync gameplay, with the first half being especially difficult.",
   },
   {
@@ -16822,7 +16822,7 @@ export const LEVELS = [
     creator: "JustXSoos",
     verifier: "Mark Napkin",
     version: "2.1",
-    tags: ["Long","Clicksync","Timings","Learny","High CPS","Duals"],
+    tags: ["Long","Clicksync","Timings","Learny","High CPS","Flow","Duals"],
     description: null,
   },
   {
@@ -16834,7 +16834,7 @@ export const LEVELS = [
     creator: "PlebKingdom",
     verifier: "KrmaL",
     version: "2.1",
-    tags: ["XL","Learny","Memory","Mirror","Nerve Control","Old Swing","Overall"],
+    tags: ["XL","Learny","Memory","Nerve Control","Old Swing","Overall"],
     description: "Surprisingly high quality joke remake of Ultrasonic, featuring an extension consisting of multiple other sonic series inspired parts. Every part in the level is made by Sans Undertale.",
   },
   {
@@ -17614,7 +17614,7 @@ export const LEVELS = [
     creator: "ZeroSR",
     verifier: "ZeroSR",
     version: "2.2",
-    tags: ["Long","Fast-Paced","Timings","Learny"],
+    tags: ["Long","Fast-Paced","Learny","Flow"],
     description: null,
   },
   {
@@ -17710,7 +17710,7 @@ export const LEVELS = [
     creator: "vit12",
     verifier: "LordVadercraft",
     version: "2.1",
-    tags: ["Long","Learny","Chokepoints","Ship","Gimmicky"],
+    tags: ["Long","Chokepoints","Learny","Ship"],
     description: "A “demon mix” type of level with around 40 seconds of gameplay with a lot of popular extremes, such as Acheron, Firework and Bloodbath with clean but simple decoration made in 2.1 by the content creator Vit12. The level contains several chokepoints and is first-half carried. It’s also the prequel to The Ultimate Return.",
   },
   {
@@ -17962,7 +17962,7 @@ export const LEVELS = [
     creator: "Arraegen",
     verifier: "Nova",
     version: "2.2",
-    tags: ["Long","Circles","Clicksync","Fast-Paced","Timings","Learny","Bossfight","Wave","Spider"],
+    tags: ["Long","Circles","Clicksync","Fast-Paced","Timings","Bossfight","Wave","Spider"],
     description: "A Nine Circles extreme themed of the AI-generated character Tung Tung Tung Sahur. Notable for having a bossfight where the Triple T tries to hit the player with his baseball bat, for the gameplay having repetitive click-sync based gameplay, and for the creator being known for composing the song and building the entire level all by himself. \n",
   },
   {
@@ -18514,7 +18514,7 @@ export const LEVELS = [
     creator: "QuazeryIceCube",
     verifier: "QuazeryIceCube",
     version: "2.2",
-    tags: ["XL","Timings","Unbalanced","Memory","Gimmicky","Slow-Paced","Nerve Control","Robot"],
+    tags: ["XL","Timings","Unbalanced","Memory","Gimmicky","Slow-Paced","Nerve Control","Ship","Robot"],
     description: "A unique minimalistic memory level using simple but effective block structures on a dark background. The gameplay is very freeform, and the large maze at the end has an immeasurable number of possible routes.",
   },
   {
@@ -18598,7 +18598,7 @@ export const LEVELS = [
     creator: "GoldSource",
     verifier: "GoldSource",
     version: "1.9",
-    tags: ["1.9PS","Long","Fast-Paced","Timings","Wave"],
+    tags: ["1.9PS","Long","Fast-Paced","Timings","Chokepoints","Wave"],
     description: null,
   },
   {
@@ -19090,7 +19090,7 @@ export const LEVELS = [
     creator: "thazm",
     verifier: "thazm",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Timings","Gimmicky","Wave"],
+    tags: ["Long","Fast-Paced","Timings","Wave"],
     description: "\nUnorthodox extreme with a slow pre-drop which heightens in both pace and difficulty at the drop with the waves being the hardest parts. The effects are very flashy and aim to obscure the player's vision.",
   },
   {
@@ -19258,7 +19258,7 @@ export const LEVELS = [
     creator: "DanZmeN",
     verifier: "Golden",
     version: "2.1",
-    tags: ["Long","NONG","Timings","Chokepoints","Unbalanced","Gimmicky","Ship","Wave","Overall"],
+    tags: ["Long","NONG","Timings","Chokepoints","Unbalanced","Ship","Wave","Overall"],
     description: "A megacollab hosted by DanZmeN and verified by Golden, featuring tricky, fast-paced timings, difficult wave sections and overall janky gameplay. Has an infamous mini-wave at the end of the level.",
   },
   {
@@ -19870,7 +19870,7 @@ export const LEVELS = [
     creator: "Devilmine",
     verifier: "Devilmine",
     version: "2.2",
-    tags: ["Medium","Chokepoints","Unbalanced","High CPS","Ship","Wave"],
+    tags: ["Medium","Chokepoints","Unbalanced","Ship","Wave"],
     description: "A short, skill-based level made using just three randomly generated colors. The gameplay is straightforward given its easier nature, but it spikes in difficulty with the ship and wave parts towards the second half of the level. rauchkammer is not advised to be beaten as a first extreme, as its gameplay is catered more towards skilled extreme grinders rather than new players.",
   },
   {
