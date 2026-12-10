@@ -41636,5 +41636,149 @@
       }
     ],
     "fetchedAt": "2026-12-07T15:14:43.517Z"
+  },
+  "8f017a00-83c8-4014-b950-b856161ce5c2": {
+    "publisher": {
+      "id": "03450486-d408-4e2d-8c43-11a106c0a59a",
+      "username": "gigadog",
+      "global_name": "archangel michael"
+    },
+    "verifications": [
+      {
+        "id": "405f01ef-3f49-4679-9f89-b8d6e57e8d4d",
+        "submitted_by": {
+          "id": "2ba6fbdd-722f-460d-8938-1392ec874658",
+          "username": "jomioka_",
+          "global_name": "Jomioka"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=SMwc_i9vtOg",
+        "hide_video": false,
+        "achieved_at": "2026-11-23T04:21:07.158212Z",
+        "created_at": "2026-11-23T04:21:07.158212Z",
+        "updated_at": "2026-11-23T04:21:07.158212Z"
+      }
+    ],
+    "fetchedAt": "2026-12-10T19:38:36.974Z"
+  },
+  "9214ba14-bd55-4ca6-9915-8379fd600c77": {
+    "publisher": {
+      "id": "c111a4a8-4c5b-4b55-ae55-ed2f9588fc1c",
+      "username": "cober106",
+      "global_name": "Cobe"
+    },
+    "verifications": [
+      {
+        "id": "54b7c627-c634-4ee3-be4e-0fab1266e77d",
+        "submitted_by": {
+          "id": "a0127b48-784a-4b4f-8123-562f93d1f341",
+          "username": "kandaigdg",
+          "global_name": "Kandai"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=kd7Wa-LCCGU",
+        "hide_video": false,
+        "achieved_at": "2026-07-06T21:00:22Z",
+        "created_at": "2026-08-16T00:23:54.883107Z",
+        "updated_at": "2026-08-16T00:23:54.883107Z"
+      }
+    ],
+    "fetchedAt": "2026-12-10T19:38:36.975Z"
+  },
+  "bd8bbff0-8f97-4b3c-ad58-4c0285d29cc7": {
+    "publisher": {
+      "id": "6e0a754d-87cc-43c9-86f6-c5086a9405bf",
+      "username": "a377f968f",
+      "global_name": "GKSolidarity"
+    },
+    "verifications": [
+      {
+        "id": "9196da24-3b7a-4606-bc0a-64910103d086",
+        "submitted_by": {
+          "id": "6e0a754d-87cc-43c9-86f6-c5086a9405bf",
+          "username": "a377f968f",
+          "global_name": "GKSolidarity"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/vkpDIknpswc?si=0646T3QXw4xnIC0E",
+        "hide_video": false,
+        "achieved_at": "2026-11-28T23:24:44.729702Z",
+        "created_at": "2026-11-28T23:24:44.729702Z",
+        "updated_at": "2026-11-28T23:24:44.729702Z"
+      }
+    ],
+    "fetchedAt": "2026-12-10T19:38:36.988Z"
+  },
+  "d1eff989-5c3f-4c16-b32f-5e82600a55d0": {
+    "publisher": {
+      "id": "8daf46e1-7fc4-4cf1-ba04-66d6dd73b1fb",
+      "username": "gabriv4",
+      "global_name": "GabriV4💜⃤💫"
+    },
+    "verifications": [
+      {
+        "id": "da3f9fe0-5ef6-4407-af36-820aaca6d18a",
+        "submitted_by": {
+          "id": "4739af84-c759-444c-8a03-f5461281d9b1",
+          "username": "sloudy",
+          "global_name": "8MB"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/sHVTUpRMSSU?si=ZuVs442mSLVvOQqo",
+        "hide_video": false,
+        "achieved_at": "2026-12-02T13:11:34.720776Z",
+        "created_at": "2026-12-02T13:11:34.720775Z",
+        "updated_at": "2026-12-02T13:11:34.720775Z"
+      }
+    ],
+    "fetchedAt": "2026-12-10T19:38:37.491Z"
+  },
+  "22f3a628-3d0b-4bfb-aa95-b73fb19c3899": {
+    "publisher": {
+      "id": "b67ebec3-7bc3-4418-9737-0ee85efc0b1a",
+      "username": "tekis01",
+      "global_name": "Texic"
+    },
+    "verifications": [
+      {
+        "id": "f583f1a5-665e-443b-87e7-7c799322adc9",
+        "submitted_by": {
+          "id": "b67ebec3-7bc3-4418-9737-0ee85efc0b1a",
+          "username": "tekis01",
+          "global_name": "Texic"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/3GHqLGMlnRY?si=UKj_NBMPvPNUSrlI",
+        "hide_video": false,
+        "achieved_at": "2026-12-02T13:19:08.977339Z",
+        "created_at": "2026-12-02T13:19:08.977339Z",
+        "updated_at": "2026-12-02T13:19:08.977339Z"
+      }
+    ],
+    "fetchedAt": "2026-12-10T19:38:37.516Z"
+  },
+  "b0a2ff7f-116e-43ce-afe4-3451f560275d": {
+    "publisher": {
+      "id": "b6d3a103-959f-4d62-8358-8941cf02118e",
+      "username": "sunflowerdisk",
+      "global_name": "sunnydisk"
+    },
+    "verifications": [
+      {
+        "id": "1328b307-9c50-4321-9912-2651d035adb4",
+        "submitted_by": {
+          "id": "b6d3a103-959f-4d62-8358-8941cf02118e",
+          "username": "sunflowerdisk",
+          "global_name": "sunnydisk"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/fySp0Gojp2Q?si=FNMRyX6ZnC14N_du",
+        "hide_video": false,
+        "achieved_at": "2026-11-29T19:52:38.739138Z",
+        "created_at": "2026-11-29T19:52:38.739138Z",
+        "updated_at": "2026-11-29T19:52:38.739138Z"
+      }
+    ],
+    "fetchedAt": "2026-12-10T19:38:37.523Z"
   }
 }
