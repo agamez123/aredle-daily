@@ -41804,5 +41804,101 @@
       }
     ],
     "fetchedAt": "2026-12-11T20:48:43.192Z"
+  },
+  "ee79ee7a-528e-4f52-a9bf-71e68be8ffbd": {
+    "publisher": {
+      "id": "698776e7-64d2-4475-8bc5-0ccafa39810f",
+      "username": "d93845037",
+      "global_name": "l4tezk"
+    },
+    "verifications": [
+      {
+        "id": "6ac022d4-db20-42d6-968b-25bff750f659",
+        "submitted_by": {
+          "id": "b02bfc41-528a-4736-95af-c9178ae7a797",
+          "username": "doladdack",
+          "global_name": "Doladdack"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/w54CDLvsFiw?si=4FaKdaEkYSDE1AYI",
+        "hide_video": false,
+        "achieved_at": "2026-10-16T02:41:06.575634Z",
+        "created_at": "2026-10-16T02:41:06.575633Z",
+        "updated_at": "2026-10-16T02:41:06.575634Z"
+      }
+    ],
+    "fetchedAt": "2026-12-12T19:36:40.518Z"
+  },
+  "e26980c3-c87a-41ad-80a9-c4f90630ef3a": {
+    "publisher": {
+      "id": "88bda792-0d3a-46c9-9c89-136f459ef438",
+      "username": "halozombies",
+      "global_name": "HaloZombies"
+    },
+    "verifications": [
+      {
+        "id": "2e090271-ef5d-4efb-a27b-de7d6a551390",
+        "submitted_by": {
+          "id": "2a9c7985-cc24-46ae-a911-b7dc126a2117",
+          "username": "aberrent",
+          "global_name": "Rose"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=GamrxNmj91w",
+        "hide_video": false,
+        "achieved_at": "2025-09-13T00:43:37Z",
+        "created_at": "2026-08-16T00:23:38.190892Z",
+        "updated_at": "2026-08-16T00:23:38.190892Z"
+      }
+    ],
+    "fetchedAt": "2026-12-12T19:36:40.532Z"
+  },
+  "ca7ed15f-97a3-4650-bf4a-66c0e4558509": {
+    "publisher": {
+      "id": "da360d58-7fb7-43b6-a57b-b51de63301b9",
+      "username": "0ba1df8b2",
+      "global_name": "MineCat9000"
+    },
+    "verifications": [
+      {
+        "id": "98fadd69-d290-4293-907f-d1eef1f27f6c",
+        "submitted_by": {
+          "id": "da360d58-7fb7-43b6-a57b-b51de63301b9",
+          "username": "0ba1df8b2",
+          "global_name": "MineCat9000"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=bzINdrm0FNw",
+        "hide_video": false,
+        "achieved_at": "2026-11-24T01:24:14.326499Z",
+        "created_at": "2026-11-24T01:24:14.326499Z",
+        "updated_at": "2026-11-24T01:24:14.326499Z"
+      }
+    ],
+    "fetchedAt": "2026-12-12T19:36:40.536Z"
+  },
+  "0dd51335-16bc-4538-9c19-4876a7588262": {
+    "publisher": {
+      "id": "52d9ffb3-2a01-4604-ad29-6322281d04a9",
+      "username": "145c075ae",
+      "global_name": "KuraiYonaka"
+    },
+    "verifications": [
+      {
+        "id": "bccbf1f9-b1b4-477e-a147-85b334d1b059",
+        "submitted_by": {
+          "id": "1ab75e92-4b6d-4782-bb37-9bc07ae3c290",
+          "username": "dnm121",
+          "global_name": "DNM121"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=iuBrXYe7dUg",
+        "hide_video": false,
+        "achieved_at": "2026-10-06T22:00:41.134333Z",
+        "created_at": "2026-10-06T22:00:41.134332Z",
+        "updated_at": "2026-10-06T22:00:41.134333Z"
+      }
+    ],
+    "fetchedAt": "2026-12-12T19:36:40.991Z"
   }
 }
