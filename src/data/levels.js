@@ -2158,7 +2158,7 @@ export const LEVELS = [
     creator: "bonscarrot",
     verifier: "trenbabypaleo",
     version: "2.2",
-    tags: ["Medium","NONG","Fast-Paced","Chokepoints","Learny","Memory","Gimmicky","Robot"],
+    tags: ["Medium","NONG","Fast-Paced","Timings","Chokepoints","Learny","Memory","Gimmicky","Robot"],
     description: "Medium length, Robot-only memory level with lots of trolls that have to be memorised and subsequently avoided as well as a goofy and cartoony decoration and atmosphere, containing 4 different sections with different places. Even though is well received, it's extremely chokepoint carried and kinda unbalanced, with the first half being considerably harder and more compressed in difficulty. Beware of the 240fps frame perfect as the first click of the second part and the blind ending.",
   },
   {
@@ -2878,7 +2878,7 @@ export const LEVELS = [
     creator: "VoTcHi",
     verifier: "VoTcHi",
     version: "2.1",
-    tags: ["XL","Fast-Paced","Timings","Chokepoints","Unbalanced","Wave","Overall"],
+    tags: ["XL","Fast-Paced","Timings","Chokepoints","Unbalanced","Learny","Wave","Overall"],
     description: "Korean space-themed megacollab by Zeta, known for its variety in part theming. Its name (according to the verifier's YouTube description) is 'a compendium of everything related to human history and [its] future'. Took 1 1/2 years to get rated, and was rated when RobTop entered a RicoLP stream and was told about the level.",
   },
   {
@@ -3202,7 +3202,7 @@ export const LEVELS = [
     creator: "Exen",
     verifier: "Atomic",
     version: "2.1",
-    tags: ["XL","Fast-Paced","Chokepoints","Learny","Duals","Overall"],
+    tags: ["XL","Fast-Paced","Chokepoints","Learny","Nerve Control","Duals","Overall"],
     description: "An old dual-heavy level hosted by Exen with an underlying space theme. Was initially built to be Top 1, but was heavily nerfed to be Top 20 at the time. Currently Exen's most well-received level thanks to its satisfying dual gameplay, though it being slightly held back by its predrop and bugs is a common sentiment amongst victors.",
   },
   {
@@ -4786,7 +4786,7 @@ export const LEVELS = [
     creator: "Swib",
     verifier: "Swib",
     version: "2.2",
-    tags: ["Long","Clicksync","Fast-Paced","High CPS","Flow","Wave","Overall"],
+    tags: ["Long","Clicksync","Fast-Paced","Chokepoints","High CPS","Flow","Wave","Overall"],
     description: "Well received sequel to Ellipsism with a satisfying click pattern and very bright drop sections. The waves in the first drop are notably unbalanced, and the last click is a major chokepoint. Despite this, the level remains very well received.",
   },
   {
@@ -6478,7 +6478,7 @@ export const LEVELS = [
     creator: "CHUZA",
     verifier: "Zeronium",
     version: "2.2",
-    tags: ["Long","Timings","Chokepoints","Learny","Gimmicky","Slow-Paced","Nerve Control","Ship"],
+    tags: ["Long","Timings","Chokepoints","Learny","Slow-Paced","Nerve Control","Ship"],
     description: "",
   },
   {
@@ -7030,7 +7030,7 @@ export const LEVELS = [
     creator: "Vizitek",
     verifier: "Kentik",
     version: "2.2",
-    tags: ["XL","Timings","Nerve Control","Ship","Spider","New Swing","Overall"],
+    tags: ["XL","Timings","Nerve Control","Ship","Overall"],
     description: "A Congregation-inspired solo extreme which, as the name suggests, is themed around agony with its bright flashes, flesh-like designs and an appropriately-chosen song. Its decoration is made mostly out of the 2.2 pixel objects, and hence it has a surprisingly low object count despite its level of detail and its length.",
   },
   {
@@ -8602,7 +8602,7 @@ export const LEVELS = [
     creator: "BIGMAC77",
     verifier: "Skulzi",
     version: "2.1",
-    tags: ["Long","Timings","Chokepoints","Gimmicky","Nerve Control","Overall"],
+    tags: ["Long","Timings","Chokepoints","Nerve Control","Overall"],
     description: "Purple Necropolis remake with a city theme throughout that was made during the transition between 2.0 and 2.1. Just like Necropolis, this level features heavy unbalanced gameplay, like the wave at 31% or the ending corridor, as well as very awkward gameplay and chokepoints. Generally not well recieved and also known for it's text right before the drop \"Enter the CITY\".",
   },
   {
@@ -8806,7 +8806,7 @@ export const LEVELS = [
     creator: "Galaxxyss",
     verifier: "-",
     version: "2.1",
-    tags: ["Long","Clicksync","Timings","High CPS","Flow","Ship","Cube"],
+    tags: ["Long","Timings","High CPS","Flow","Ship","Cube"],
     description: "Vibrant flower-themed design level dedicated to the musician and VTuber Mori Calliope. It features a strong contrast where its slow-paced and tranquil build-up breaks into a flowy and dazzling fast-paced drop lasting until the end. ",
   },
   {
@@ -10018,7 +10018,7 @@ export const LEVELS = [
     creator: "itsAneko",
     verifier: "itsAneko",
     version: "2.2",
-    tags: ["Long","NONG","Timings","Unbalanced","Ship","UFO","Wave"],
+    tags: ["Long","NONG","Timings","Unbalanced","Learny","Ship","UFO","Wave"],
     description: null,
   },
   {
@@ -10750,7 +10750,7 @@ export const LEVELS = [
     creator: "StarkytheSalad",
     verifier: "ViewSonic",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Gimmicky","Overall"],
+    tags: ["Long","Fast-Paced","Overall"],
     description: null,
   },
   {
@@ -11098,7 +11098,7 @@ export const LEVELS = [
     creator: "TeamN2",
     verifier: "GoodSmile",
     version: "2.0",
-    tags: ["Long","Chokepoints","Memory","Wave"],
+    tags: ["Long","Chokepoints","Unbalanced","Memory","Wave"],
     description: "A classic 2.0 level with challenging, diverse gameplay and icy blue theming. Has an infamous memory part near the end requiring the player to collect 21 keys in a specific order.",
   },
   {
@@ -11866,7 +11866,7 @@ export const LEVELS = [
     creator: "Kaito",
     verifier: "Cinci",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Timings","Chokepoints","Gimmicky","Bossfight","Wave","Duals","Overall"],
+    tags: ["Long","Fast-Paced","Timings","Chokepoints","Bossfight","Wave","Duals","Overall"],
     description: "Grayscale with red level, with a lot of blood details. This was initially a nearly-impossible top 1, before being extremely nerfed. While everything's mostly balanced, the wave sections can be quite the difficulty spikes.",
   },
   {
@@ -11974,7 +11974,7 @@ export const LEVELS = [
     creator: "-",
     verifier: "-",
     version: "2.1",
-    tags: ["Long","Timings","Chokepoints","High CPS","Gimmicky","Cube","Duals"],
+    tags: ["Long","Timings","Chokepoints","High CPS","Gimmicky","Cube","UFO","Duals"],
     description: null,
   },
   {
@@ -12550,7 +12550,7 @@ export const LEVELS = [
     creator: "Platnuu",
     verifier: "Technical",
     version: "2.1",
-    tags: ["Long","Timings","Chokepoints","Slow-Paced","Wave","Old Swing"],
+    tags: ["Long","Timings","Chokepoints","Slow-Paced","Wave","Old Swing","Overall"],
     description: "The second level in Platnuu's Interface trilogy. Has a very chill atmosphere and gameplay that is mostly timings, wave, and ship. Was supposed to have an extension but was released early.",
   },
   {
@@ -12658,7 +12658,7 @@ export const LEVELS = [
     creator: "GiaMMix",
     verifier: "YakobNugget",
     version: "2.1",
-    tags: ["Long","Fast-Paced","Timings","Flow","Overall"],
+    tags: ["Long","Fast-Paced","Timings","Chokepoints","Flow","Duals","Overall"],
     description: null,
   },
   {
@@ -13342,7 +13342,7 @@ export const LEVELS = [
     creator: "Koopazu",
     verifier: "Blook18",
     version: "2.1",
-    tags: ["XL","Chokepoints","Learny","Nerve Control"],
+    tags: ["XL","Chokepoints","Learny","Nerve Control","Overall"],
     description: null,
   },
   {
@@ -15022,7 +15022,7 @@ export const LEVELS = [
     creator: "YouknowwhoGD",
     verifier: "royen",
     version: "1.9",
-    tags: ["1.9PS","Long","Ship","Wave","Overall"],
+    tags: ["1.9PS","Long","Chokepoints","Ship","Wave","Overall"],
     description: "1.9 Christmas-themed megacollab hosted by Youknowwho. ",
   },
   {
@@ -15298,7 +15298,7 @@ export const LEVELS = [
     creator: "TwisterDude161",
     verifier: "TwisterDude161",
     version: "2.2",
-    tags: ["Long","Timings","Chokepoints","Unbalanced","Learny","High CPS","Ship"],
+    tags: ["Long","Timings","Chokepoints","Unbalanced","Learny","High CPS","Gimmicky","Ship"],
     description: "Remake of Quadraric Function by Megadere, an old impossible level that was made in 2014. Features portal-dominated ship gameplay, hard cube timings, a graffiti-wall UFO spam, and an infamous blue orb spam at the very end of the level.",
   },
   {
@@ -15742,7 +15742,7 @@ export const LEVELS = [
     creator: "vonic",
     verifier: "Pipz",
     version: "2.1",
-    tags: ["Long","Timings","Learny","Chokepoints","Overall"],
+    tags: ["Long","Timings","Learny","Duals","Overall"],
     description: null,
   },
   {
@@ -15802,7 +15802,7 @@ export const LEVELS = [
     creator: "Woom",
     verifier: "swiborg",
     version: "2.1",
-    tags: ["Long","Clicksync","Fast-Paced","Learny","High CPS","Flow"],
+    tags: ["Long","Clicksync","Fast-Paced","Chokepoints","Unbalanced","Learny","High CPS","Flow","Wave"],
     description: "Influential red flow megacollab, inspiring many other levels and essentially acting as a blueprint for modern flow gameplay. Features quintessential flow gameplay: learny, fast paced, high cps, clicksync based gameplay with frequent gamemode switches and some tough short waves.",
   },
   {
@@ -17086,7 +17086,7 @@ export const LEVELS = [
     creator: "ikkyseen",
     verifier: "ikkyseen",
     version: "2.1",
-    tags: ["Long","Timings","Slow-Paced","Robot"],
+    tags: ["Long","Timings","Chokepoints","Unbalanced","Slow-Paced","Robot"],
     description: null,
   },
   {
@@ -17218,7 +17218,7 @@ export const LEVELS = [
     creator: "heatherhayes",
     verifier: "heatherhayes",
     version: "2.2",
-    tags: ["Medium","NONG","Clicksync","Learny","High CPS"],
+    tags: ["Medium","NONG","Clicksync","Timings","Learny","High CPS","New Swing"],
     description: null,
   },
   {
@@ -18178,7 +18178,7 @@ export const LEVELS = [
     creator: "Dashiell10",
     verifier: "Dashiell10",
     version: "2.1",
-    tags: ["Long","Overall","Timings","Spider"],
+    tags: ["Long","Timings","Slow-Paced","Spider","Overall"],
     description: null,
   },
   {
@@ -18370,7 +18370,7 @@ export const LEVELS = [
     creator: "kreno",
     verifier: "harrisongamez",
     version: "2.2",
-    tags: ["Long","NONG","Timings","Overall"],
+    tags: ["Long","NONG","Timings","Unbalanced","Ship","Ball","Wave"],
     description: "Solo extreme by Kreno set to the Gorillaz song of the same name. Has a fully greyscale colour scheme and skill based gameplay.",
   },
   {
@@ -18778,7 +18778,7 @@ export const LEVELS = [
     creator: "clmaxi",
     verifier: "GabriNick",
     version: "2.2",
-    tags: ["Long","Clicksync","Learny","Flow","Overall"],
+    tags: ["Long","Clicksync","Learny","Flow","Ship","Overall"],
     description: null,
   },
   {

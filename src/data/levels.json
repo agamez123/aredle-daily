@@ -3568,6 +3568,7 @@
       "Medium",
       "NONG",
       "Fast-Paced",
+      "Timings",
       "Chokepoints",
       "Learny",
       "Memory",
@@ -4749,6 +4750,7 @@
       "Timings",
       "Chokepoints",
       "Unbalanced",
+      "Learny",
       "Wave",
       "Overall"
     ]
@@ -5287,6 +5289,7 @@
       "Fast-Paced",
       "Chokepoints",
       "Learny",
+      "Nerve Control",
       "Duals",
       "Overall"
     ]
@@ -7810,6 +7813,7 @@
       "Long",
       "Clicksync",
       "Fast-Paced",
+      "Chokepoints",
       "High CPS",
       "Flow",
       "Wave",
@@ -10395,7 +10399,6 @@
       "Timings",
       "Chokepoints",
       "Learny",
-      "Gimmicky",
       "Slow-Paced",
       "Nerve Control",
       "Ship"
@@ -11263,8 +11266,6 @@
       "Timings",
       "Nerve Control",
       "Ship",
-      "Spider",
-      "New Swing",
       "Overall"
     ]
   },
@@ -13669,7 +13670,6 @@
       "Long",
       "Timings",
       "Chokepoints",
-      "Gimmicky",
       "Nerve Control",
       "Overall"
     ]
@@ -13986,7 +13986,6 @@
     "version": "2.1",
     "tags": [
       "Long",
-      "Clicksync",
       "Timings",
       "High CPS",
       "Flow",
@@ -15857,6 +15856,7 @@
       "NONG",
       "Timings",
       "Unbalanced",
+      "Learny",
       "Ship",
       "UFO",
       "Wave"
@@ -16986,7 +16986,6 @@
     "tags": [
       "Long",
       "Fast-Paced",
-      "Gimmicky",
       "Overall"
     ]
   },
@@ -17539,6 +17538,7 @@
     "tags": [
       "Long",
       "Chokepoints",
+      "Unbalanced",
       "Memory",
       "Wave"
     ]
@@ -18717,7 +18717,6 @@
       "Fast-Paced",
       "Timings",
       "Chokepoints",
-      "Gimmicky",
       "Bossfight",
       "Wave",
       "Duals",
@@ -18882,6 +18881,7 @@
       "High CPS",
       "Gimmicky",
       "Cube",
+      "UFO",
       "Duals"
     ]
   },
@@ -19759,7 +19759,8 @@
       "Chokepoints",
       "Slow-Paced",
       "Wave",
-      "Old Swing"
+      "Old Swing",
+      "Overall"
     ]
   },
   {
@@ -19925,7 +19926,9 @@
       "Long",
       "Fast-Paced",
       "Timings",
+      "Chokepoints",
       "Flow",
+      "Duals",
       "Overall"
     ]
   },
@@ -20946,7 +20949,8 @@
       "XL",
       "Chokepoints",
       "Learny",
-      "Nerve Control"
+      "Nerve Control",
+      "Overall"
     ]
   },
   {
@@ -23516,6 +23520,7 @@
     "tags": [
       "1.9PS",
       "Long",
+      "Chokepoints",
       "Ship",
       "Wave",
       "Overall"
@@ -23943,6 +23948,7 @@
       "Unbalanced",
       "Learny",
       "High CPS",
+      "Gimmicky",
       "Ship"
     ]
   },
@@ -24613,7 +24619,7 @@
       "Long",
       "Timings",
       "Learny",
-      "Chokepoints",
+      "Duals",
       "Overall"
     ]
   },
@@ -24699,9 +24705,12 @@
       "Long",
       "Clicksync",
       "Fast-Paced",
+      "Chokepoints",
+      "Unbalanced",
       "Learny",
       "High CPS",
-      "Flow"
+      "Flow",
+      "Wave"
     ]
   },
   {
@@ -26659,6 +26668,8 @@
     "tags": [
       "Long",
       "Timings",
+      "Chokepoints",
+      "Unbalanced",
       "Slow-Paced",
       "Robot"
     ]
@@ -26860,8 +26871,10 @@
       "Medium",
       "NONG",
       "Clicksync",
+      "Timings",
       "Learny",
-      "High CPS"
+      "High CPS",
+      "New Swing"
     ]
   },
   {
@@ -28302,9 +28315,10 @@
     "version": "2.1",
     "tags": [
       "Long",
-      "Overall",
       "Timings",
-      "Spider"
+      "Slow-Paced",
+      "Spider",
+      "Overall"
     ]
   },
   {
@@ -28588,7 +28602,10 @@
       "Long",
       "NONG",
       "Timings",
-      "Overall"
+      "Unbalanced",
+      "Ship",
+      "Ball",
+      "Wave"
     ]
   },
   {
@@ -29212,6 +29229,7 @@
       "Clicksync",
       "Learny",
       "Flow",
+      "Ship",
       "Overall"
     ]
   },
