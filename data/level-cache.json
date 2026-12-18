@@ -41900,5 +41900,155 @@
       }
     ],
     "fetchedAt": "2026-12-12T19:36:40.991Z"
+  },
+  "c9d2cf48-316d-4ece-9d91-6b6975a3f2ea": {
+    "publisher": {
+      "id": "fdd8a8ae-2e22-44db-8dc5-898410986fca",
+      "username": "fcf2cd538",
+      "global_name": "geniusmode"
+    },
+    "verifications": [
+      {
+        "id": "823da66f-7cb1-4b0d-a339-6d76f05fc7b8",
+        "submitted_by": {
+          "id": "fdd8a8ae-2e22-44db-8dc5-898410986fca",
+          "username": "fcf2cd538",
+          "global_name": "geniusmode"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/jg_3P_IJye8?si=KDWe_CSsXEmoNOB1",
+        "completion_time_verified": true,
+        "achieved_at": "2026-11-12T20:51:24.004205Z",
+        "hide_video": false,
+        "created_at": "2026-11-12T20:51:24.004205Z",
+        "updated_at": "2026-11-12T20:51:24.004205Z"
+      }
+    ],
+    "fetchedAt": "2026-12-18T10:31:02.499Z"
+  },
+  "45735870-786f-4e21-80b6-e3e3dc344e56": {
+    "publisher": {
+      "id": "b3a8d110-d1c3-4bd1-b803-18fb8719231a",
+      "username": "flufflebag",
+      "global_name": "Zeronium"
+    },
+    "verifications": [
+      {
+        "id": "5553beef-998c-4453-bc9a-fd06c45b2c93",
+        "submitted_by": {
+          "id": "b3a8d110-d1c3-4bd1-b803-18fb8719231a",
+          "username": "flufflebag",
+          "global_name": "Zeronium"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/L_RADcwmcAs?si=awXAEEgLAW698bTY",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-12T20:55:23.094671Z",
+        "hide_video": false,
+        "created_at": "2026-12-12T20:55:23.094670Z",
+        "updated_at": "2026-12-12T20:55:23.094670Z"
+      }
+    ],
+    "fetchedAt": "2026-12-18T10:31:02.520Z"
+  },
+  "14d42802-05f2-48a4-bb1c-ccc74e31226e": {
+    "publisher": {
+      "id": "8c5427ab-dbe4-4c0d-8533-1505ae51b4ad",
+      "username": "23jabeln",
+      "global_name": "23jabeln"
+    },
+    "verifications": [
+      {
+        "id": "d8634e91-331a-4c1c-8f63-feee30a3a9f4",
+        "submitted_by": {
+          "id": "f955bc45-05ec-41d9-b436-287e2d4a4d52",
+          "username": "adanz9.",
+          "global_name": "Adanz9"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/73YX9yC5MGU?si=av2Orj4uN2HaM469",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-07T18:53:55.662988Z",
+        "hide_video": false,
+        "created_at": "2026-12-07T18:53:55.662988Z",
+        "updated_at": "2026-12-07T18:53:55.662988Z"
+      }
+    ],
+    "fetchedAt": "2026-12-18T10:31:02.521Z"
+  },
+  "488d1d33-47df-4e76-af49-915eccc315fa": {
+    "publisher": {
+      "id": "18625172-29a5-4f7b-a187-c61c0116be84",
+      "username": "0bb1fa116",
+      "global_name": "2Marley2"
+    },
+    "verifications": [
+      {
+        "id": "91744a50-a624-472c-bacb-1cdb2a9a0cc0",
+        "submitted_by": {
+          "id": "18625172-29a5-4f7b-a187-c61c0116be84",
+          "username": "0bb1fa116",
+          "global_name": "2Marley2"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/7ZNLTV72U8o?si=py8m426cysJ01vO4",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-01T15:35:01.668634Z",
+        "hide_video": false,
+        "created_at": "2026-12-01T15:35:01.668634Z",
+        "updated_at": "2026-12-01T15:35:01.668634Z"
+      }
+    ],
+    "fetchedAt": "2026-12-18T10:31:02.954Z"
+  },
+  "4aeeddcc-ee69-4a21-8c09-2c806a182620": {
+    "publisher": {
+      "id": "d117fa21-c3e2-45dc-a87a-cde2f75f1a94",
+      "username": "roszek_roszek",
+      "global_name": "Roszek"
+    },
+    "verifications": [
+      {
+        "id": "80208a77-eda9-48c0-bb19-e02497dd6955",
+        "submitted_by": {
+          "id": "d117fa21-c3e2-45dc-a87a-cde2f75f1a94",
+          "username": "roszek_roszek",
+          "global_name": "Roszek"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/SlH60rTXRVM?si=sCSa0HKWAzI-2lFA",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-12T21:03:38.918907Z",
+        "hide_video": false,
+        "created_at": "2026-12-12T21:03:38.918907Z",
+        "updated_at": "2026-12-12T21:03:38.918907Z"
+      }
+    ],
+    "fetchedAt": "2026-12-18T10:31:02.973Z"
+  },
+  "ea5024cf-4704-43f9-ae13-6f3efe5d97d1": {
+    "publisher": {
+      "id": "730008b2-8606-426a-847f-30effadb2a4c",
+      "username": "therysnergamer",
+      "global_name": "therysnergamer"
+    },
+    "verifications": [
+      {
+        "id": "39022842-1613-4daf-8d13-93abd95e8190",
+        "submitted_by": {
+          "id": "730008b2-8606-426a-847f-30effadb2a4c",
+          "username": "therysnergamer",
+          "global_name": "therysnergamer"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/R0bkDLMb-fw?si=TC5UzooEaHRPFvg4",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-12T20:58:01.695761Z",
+        "hide_video": false,
+        "created_at": "2026-12-12T20:58:01.695761Z",
+        "updated_at": "2026-12-12T20:58:01.695761Z"
+      }
+    ],
+    "fetchedAt": "2026-12-18T10:31:02.979Z"
   }
 }
