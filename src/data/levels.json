@@ -2073,10 +2073,30 @@
     ]
   },
   {
+    "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
+    "level_id": 105593215,
+    "name": "ORDINARY",
+    "position": 98,
+    "status": "MainList",
+    "song": 815245,
+    "creator": "vit12",
+    "verifier": "wPopoff",
+    "version": null,
+    "tags": [
+      "1126a7d5-658a-4b03-91cb-698160156bbc",
+      "568dec20-9ed6-4709-9017-c60aafde0069",
+      "79f98946-eaaa-4fd0-ba65-e73055007701",
+      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+      "cb2c6069-1491-4560-acae-4af73a133683",
+      "ea20e1e4-2954-4511-ad58-6082931302bf",
+      "f962bff4-a4dd-44f1-91c2-47e34f554284"
+    ]
+  },
+  {
     "id": "d7373b5b-fa60-4b67-9683-cf3c1f088a8d",
     "level_id": 95049815,
     "name": "Climax",
-    "position": 98,
+    "position": 99,
     "status": "MainList",
     "song": 905108,
     "creator": "HushLC",
@@ -2091,26 +2111,6 @@
       "ceef3cf5-9449-4736-93e5-bc5f267a1ffc",
       "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
       "ea3f89d3-d9d7-422a-b5c0-2f1639074a69",
-      "f962bff4-a4dd-44f1-91c2-47e34f554284"
-    ]
-  },
-  {
-    "id": "699e6b35-7f79-4413-b300-0b30c0cdb8d6",
-    "level_id": 105593215,
-    "name": "ORDINARY",
-    "position": 99,
-    "status": "MainList",
-    "song": 815245,
-    "creator": "vit12",
-    "verifier": "wPopoff",
-    "version": null,
-    "tags": [
-      "1126a7d5-658a-4b03-91cb-698160156bbc",
-      "568dec20-9ed6-4709-9017-c60aafde0069",
-      "79f98946-eaaa-4fd0-ba65-e73055007701",
-      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-      "cb2c6069-1491-4560-acae-4af73a133683",
-      "ea20e1e4-2954-4511-ad58-6082931302bf",
       "f962bff4-a4dd-44f1-91c2-47e34f554284"
     ]
   },
