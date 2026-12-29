@@ -42240,5 +42240,145 @@
       }
     ],
     "fetchedAt": "2026-12-23T11:26:55.814Z"
+  },
+  "1046333d-8181-48c5-961c-2c99de17bfee": {
+    "publisher": {
+      "id": "fcdec005-0f2f-449e-ad4a-e7f62a45794b",
+      "username": "20944d3a7",
+      "global_name": "SantiXgh"
+    },
+    "verifications": [
+      {
+        "id": "dc6eae05-9fbb-42bc-a3e2-d8dc308bb8bf",
+        "submitted_by": {
+          "id": "6a649d6b-26c1-4c6d-a734-db1922328b44",
+          "username": "coffeechips",
+          "global_name": "CoffeeChips"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=k7biLF_TRAw",
+        "completion_time_verified": true,
+        "achieved_at": "2026-04-22T05:52:52Z",
+        "hide_video": false,
+        "created_at": "2026-08-16T02:03:32.640461Z",
+        "updated_at": "2026-08-16T02:03:32.640461Z"
+      },
+      {
+        "id": "4345b110-d638-4eba-8b54-b3a21f0f7bcc",
+        "submitted_by": {
+          "id": "3a4cb842-c679-40fc-ae61-a900674c67e7",
+          "username": "guillens",
+          "global_name": "GuillExprex52"
+        },
+        "mobile": false,
+        "video_url": "https://www.youtube.com/watch?v=cXsMoU4fXuA",
+        "completion_time_verified": true,
+        "achieved_at": "2026-04-23T20:40:08Z",
+        "hide_video": false,
+        "created_at": "2026-08-16T00:23:26.565479Z",
+        "updated_at": "2026-08-16T00:23:26.565479Z"
+      }
+    ],
+    "fetchedAt": "2026-12-29T12:28:36.934Z"
+  },
+  "d16ebc6f-e0ad-48fd-9a8b-3778d630822d": {
+    "publisher": {
+      "id": "836bb5dc-bbb1-40c1-bc2d-bb081506fc08",
+      "username": "fc8e441ee",
+      "global_name": "QuazeryIceCube"
+    },
+    "verifications": [
+      {
+        "id": "178ac265-b975-4be7-baa1-1b99cda3d169",
+        "submitted_by": {
+          "id": "836bb5dc-bbb1-40c1-bc2d-bb081506fc08",
+          "username": "fc8e441ee",
+          "global_name": "QuazeryIceCube"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/rdPJRlGIshY?si=kJFwfI8Ru6CVDe1n",
+        "completion_time_verified": true,
+        "achieved_at": "2026-11-29T19:46:38.828922Z",
+        "hide_video": false,
+        "created_at": "2026-11-29T19:46:38.828922Z",
+        "updated_at": "2026-11-29T19:46:38.828922Z"
+      }
+    ],
+    "fetchedAt": "2026-12-29T12:28:36.962Z"
+  },
+  "ba5cf011-9667-4042-b06c-fa77ffcd90e9": {
+    "publisher": {
+      "id": "aee4daad-8c6e-45a6-8174-5748cbb8d4d0",
+      "username": "599bc909d",
+      "global_name": "ItsHybrid"
+    },
+    "verifications": [
+      {
+        "id": "ae4858ca-58d4-4086-b993-79a43bcb363c",
+        "submitted_by": {
+          "id": "21a0d985-d2da-4b5f-8f4c-60670a937315",
+          "username": "menrejend",
+          "global_name": "guillester"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/j5MV6_j0RQk?si=o_CdDFnIx7dJ8hAA",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-20T20:29:49.219945Z",
+        "hide_video": false,
+        "created_at": "2026-12-20T20:29:49.219945Z",
+        "updated_at": "2026-12-20T20:29:49.219945Z"
+      }
+    ],
+    "fetchedAt": "2026-12-29T12:28:36.968Z"
+  },
+  "290ed251-e92f-432b-a310-a8e82ecefe8c": {
+    "publisher": {
+      "id": "9505b78c-2c15-4095-85ac-c2f2c7cf0c25",
+      "username": "dumcube",
+      "global_name": "dumy"
+    },
+    "verifications": [
+      {
+        "id": "dfcaefdf-224e-49e7-9b45-3b8a094a7b5b",
+        "submitted_by": {
+          "id": "fd2b5944-664b-4e66-8acc-928fcabc0ba6",
+          "username": "b4dffae43",
+          "global_name": "lTorenn"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/opVveIwxSRU",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-15T21:38:52.934893Z",
+        "hide_video": false,
+        "created_at": "2026-12-15T21:38:52.934892Z",
+        "updated_at": "2026-12-15T21:38:52.934892Z"
+      }
+    ],
+    "fetchedAt": "2026-12-29T12:28:37.403Z"
+  },
+  "023a0424-71a2-444b-9d41-342855f6f78f": {
+    "publisher": {
+      "id": "6ad07990-72f2-47e3-8cb2-faef63276c5b",
+      "username": "duquee1",
+      "global_name": "Duque"
+    },
+    "verifications": [
+      {
+        "id": "1eb03f6f-a056-40b8-8b75-ae2574c93473",
+        "submitted_by": {
+          "id": "6ad07990-72f2-47e3-8cb2-faef63276c5b",
+          "username": "duquee1",
+          "global_name": "Duque"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/fTAOaoRVwUA",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-15T21:33:13.789175Z",
+        "hide_video": false,
+        "created_at": "2026-12-15T21:33:13.789175Z",
+        "updated_at": "2026-12-15T21:33:13.789175Z"
+      }
+    ],
+    "fetchedAt": "2026-12-29T12:28:37.437Z"
   }
 }
