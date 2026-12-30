@@ -42380,5 +42380,45 @@
       }
     ],
     "fetchedAt": "2026-12-29T12:28:37.437Z"
+  },
+  "131149d3-0501-4160-af5b-e296bcf5ab77": {
+    "publisher": {
+      "id": "1a451f2a-65f6-491c-b7e0-7744fc32d3ea",
+      "username": "xeph3ron",
+      "global_name": "Xepheron"
+    },
+    "verifications": [
+      {
+        "id": "bd08965a-0715-4c59-bc63-b32ecfbd7caf",
+        "submitted_by": {
+          "id": "20dda579-157d-4b55-ab1c-1dd18c271883",
+          "username": "rzedd",
+          "global_name": "Rzedd"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/9qHjQ8oEFrk?si=7hHbWI4JYpwx_u7x",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-21T08:46:19.454313Z",
+        "hide_video": false,
+        "created_at": "2026-12-21T08:46:19.454313Z",
+        "updated_at": "2026-12-21T08:46:19.454313Z"
+      },
+      {
+        "id": "96fea50d-0ceb-4f3b-862d-516d95d787dc",
+        "submitted_by": {
+          "id": "1a451f2a-65f6-491c-b7e0-7744fc32d3ea",
+          "username": "xeph3ron",
+          "global_name": "Xepheron"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/9qHjQ8oEFrk?si=7hHbWI4JYpwx_u7x",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-21T08:46:56.413043Z",
+        "hide_video": false,
+        "created_at": "2026-12-21T08:46:56.413043Z",
+        "updated_at": "2026-12-21T08:46:56.413043Z"
+      }
+    ],
+    "fetchedAt": "2026-12-30T11:50:58.541Z"
   }
 }
