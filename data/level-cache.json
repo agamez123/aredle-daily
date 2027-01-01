@@ -42420,5 +42420,30 @@
       }
     ],
     "fetchedAt": "2026-12-30T11:50:58.541Z"
+  },
+  "0f466e33-c430-47c6-ad43-7ccfeb6757cb": {
+    "publisher": {
+      "id": "3874a1a1-93b7-4eaa-89cf-658fedf3b75f",
+      "username": "af03ed60f",
+      "global_name": "overfishing"
+    },
+    "verifications": [
+      {
+        "id": "a68d0c71-112c-4e6e-b2a2-ef43873b3b08",
+        "submitted_by": {
+          "id": "57e3c648-9f24-4fc3-a785-5da0175fdc21",
+          "username": "breaddemon",
+          "global_name": "Bread Demon"
+        },
+        "mobile": false,
+        "video_url": "https://youtu.be/PAn5x4Rgasg?si=SibpnkwKJY8PdXWI",
+        "completion_time_verified": true,
+        "achieved_at": "2026-12-02T13:05:16.469249Z",
+        "hide_video": false,
+        "created_at": "2026-12-02T13:05:16.469248Z",
+        "updated_at": "2026-12-02T13:05:16.469249Z"
+      }
+    ],
+    "fetchedAt": "2027-01-01T12:46:12.160Z"
   }
 }
